@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mix of Life — Jimmy Brûs</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="top">
+        <div class="brand">
+          <h1>Mix of Life</h1>
+          <p class="lede">Jimmy Brûs mixes, set against the weeks they came out.</p>
+        </div>
+        <div class="controls">
+          <label class="search">
+            <span class="sr">Search mixes</span>
+            <input id="search" type="search" placeholder="Find a mix or event" autocomplete="off" />
+          </label>
+          <label class="window">
+            Link window
+            <select id="window">
+              <option value="21">3 weeks</option>
+              <option value="45" selected>6 weeks</option>
+              <option value="90">3 months</option>
+            </select>
+          </label>
+          <div class="years" id="years" role="tablist" aria-label="Jump to year"></div>
+        </div>
+      </header>
+      <main class="stage-wrap">
+        <svg id="stage" role="img" aria-label="Timeline network of mixes and world events"></svg>
+        <p class="hint">Drag to travel. Scroll to zoom. Click a mix to play it.</p>
+      </main>
+      <aside id="detail" class="detail" hidden></aside>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
