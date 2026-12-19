@@ -1,15 +1,3 @@
-const EUROPE = new Set([
-  "gb", "fr", "de", "it", "es", "no", "ch", "ua", "eu", "va", "nl", "pl", "pt", "gr", "ie",
-  "se", "dk", "at", "be", "cz", "hu", "ro", "ru",
-]);
-const ASIA = new Set([
-  "cn", "hk", "jp", "kr", "ph", "my", "bd", "np", "mm", "tw", "af", "pk", "in", "id", "vn", "th",
-]);
-const MIDDLE_EAST = new Set(["eg", "ps", "iq", "ir", "sa", "lb", "sy", "ye", "qa", "ae", "tr", "il"]);
-const AFRICA = new Set(["za", "sd", "cd", "ug", "ma", "ke", "et", "ng", "gh"]);
-const AMERICAS = new Set(["us", "br", "cu", "ve", "mx", "pe", "cl", "ar", "ca", "ht", "jm"]);
-const OCEANIA = new Set(["au", "nz", "pg", "fj"]);
-
 export type PlaceFilter =
   | "all"
   | "australia"
@@ -31,9 +19,58 @@ export type KindFilter =
   | "prehistory"
   | "future";
 
-type FilterEvent = { place: string; category: string; group?: string; year: number; speculative?: boolean };
+export type PlaceOption = { value: PlaceFilter; label: string };
+export type KindOption = { value: KindFilter; label: string };
 
-export function matchesPlace(event: FilterEvent, filter: PlaceFilter): boolean {
+const EUROPE = new Set([
+  "gb", "fr", "de", "it", "es", "no", "ch", "ua", "eu", "va", "nl", "pl", "pt", "gr", "ie",
+  "se", "dk", "at", "be", "cz", "hu", "ro", "ru",
+]);
+const ASIA = new Set([
+  "cn", "hk", "jp", "kr", "ph", "my", "bd", "np", "mm", "tw", "af", "pk", "in", "id", "vn", "th",
+]);
+const MIDDLE_EAST = new Set(["eg", "ps", "iq", "ir", "sa", "lb", "sy", "ye", "qa", "ae", "tr", "il"]);
+const AFRICA = new Set(["za", "sd", "cd", "ug", "ma", "ke", "et", "ng", "gh", "gw"]);
+const AMERICAS = new Set(["us", "br", "cu", "ve", "mx", "pe", "cl", "ar", "ca", "ht", "jm"]);
+const OCEANIA = new Set(["au", "nz", "pg", "fj"]);
+
+export const PLACE_OPTIONS: PlaceOption[] = [
+  { value: "all", label: "All places" },
+  { value: "australia", label: "Australia" },
+  { value: "united-states", label: "United States" },
+  { value: "europe", label: "Europe" },
+  { value: "asia", label: "Asia" },
+  { value: "middle-east", label: "Middle East" },
+  { value: "africa", label: "Africa" },
+  { value: "americas", label: "Americas" },
+  { value: "oceania", label: "Oceania" },
+];
+
+export const KIND_OPTIONS: KindOption[] = [
+  { value: "all", label: "All kinds" },
+  { value: "world", label: "World events" },
+  { value: "sky", label: "Sky and astronomy" },
+  { value: "invention", label: "Inventions" },
+  { value: "nation", label: "Nations and colonies" },
+  { value: "plague", label: "Plagues and epidemics" },
+  { value: "prehistory", label: "Deep time and prehistory" },
+  { value: "future", label: "Imagined future" },
+];
+
+const CATEGORY_COLOR: Record<string, string> = {
+  politics: "#e2b07a",
+  conflict: "#e07a8a",
+  disaster: "#e09a62",
+  climate: "#7dcea0",
+  health: "#8fd4ea",
+  science: "#b7a6f0",
+  culture: "#d59ae0",
+  future: "#d59ae0",
+};
+
+type FilterEvent = { place: string; group?: string; speculative?: boolean };
+
+function matchesPlace(event: FilterEvent, filter: PlaceFilter): boolean {
   if (filter === "all") return true;
   if (filter === "australia") return event.place === "au";
   if (filter === "united-states") return event.place === "us";
@@ -46,18 +83,25 @@ export function matchesPlace(event: FilterEvent, filter: PlaceFilter): boolean {
   return true;
 }
 
-export function matchesKind(event: FilterEvent, filter: KindFilter): boolean {
+function matchesKind(event: FilterEvent, filter: KindFilter): boolean {
   if (filter === "all") return true;
-  if (filter === "world") return event.group === "world";
-  if (filter === "sky") return event.group === "sky";
-  if (filter === "invention") return event.group === "invention";
-  if (filter === "nation") return event.group === "nation";
-  if (filter === "plague") return event.group === "plague";
-  if (filter === "prehistory") return event.group === "prehistory";
   if (filter === "future") return event.group === "future" || Boolean(event.speculative);
-  return true;
+  return event.group === filter;
 }
 
 export function matchesFilters(event: FilterEvent, place: PlaceFilter, kind: KindFilter): boolean {
   return matchesPlace(event, place) && matchesKind(event, kind);
+}
+
+export function eventStroke(event: { category: string; group?: string }): string {
+  if (event.group === "sky") return "#8fd4ea";
+  return CATEGORY_COLOR[event.category] ?? "#e2b07a";
+}
+
+export function isPlaceFilter(value: string): value is PlaceFilter {
+  return PLACE_OPTIONS.some((option) => option.value === value);
+}
+
+export function isKindFilter(value: string): value is KindFilter {
+  return KIND_OPTIONS.some((option) => option.value === value);
 }

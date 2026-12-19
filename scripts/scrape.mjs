@@ -1,7 +1,8 @@
 /**
  * Local SoundCloud scrape via a real browser.
  * SoundCloud's public pages are JS-rendered; this opens Chromium, scrolls the
- * tracks list, and writes public/data/mixes.json. No SoundCloud API key.
+ * tracks list, and writes src/data/mixes.json. Mixcloud merge then publishes
+ * the archive. No SoundCloud API key.
  */
 import { chromium } from "playwright";
 import { mkdir, writeFile } from "node:fs/promises";
@@ -10,7 +11,6 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "src/data/mixes.json");
-const PUBLIC_OUT = path.join(ROOT, "public/data/mixes.json");
 const PROFILE = "https://soundcloud.com/jimmybrus/tracks";
 
 function undouble(n) {
@@ -99,6 +99,7 @@ const cleaned = tracks.map((t) => ({
   ...t,
   plays: undouble(t.plays),
   comments: undouble(t.comments),
+  sources: [{ platform: "soundcloud", url: t.url }],
 }));
 
 const payload = JSON.stringify(
@@ -117,9 +118,7 @@ const payload = JSON.stringify(
   2,
 );
 await mkdir(path.dirname(OUT), { recursive: true });
-await mkdir(path.dirname(PUBLIC_OUT), { recursive: true });
 await writeFile(OUT, payload);
-await writeFile(PUBLIC_OUT, payload);
 console.log(`Wrote ${cleaned.length} tracks to ${OUT}`);
 const { mergeMixcloud } = await import("./merge-mixcloud.mjs");
 await mergeMixcloud();

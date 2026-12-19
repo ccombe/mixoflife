@@ -11,7 +11,8 @@
     "scrape": "node scripts/scrape.mjs",
     "mixcloud": "node scripts/merge-mixcloud.mjs",
     "archive": "python3 scripts/build-archive.py",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test src/*.test.ts scripts/*.test.mjs"
   },
   "dependencies": {
     "d3": "^7.9.2",

@@ -1,38 +1,49 @@
 import * as d3 from "d3";
-import { startCosmos } from "./cosmos";
-import { flagUrl, markColor, placeLabel } from "./flags";
-import { linkMixesToEvents } from "./link";
-import { matchesFilters, type KindFilter, type PlaceFilter } from "./regions";
+import { startCosmos } from "./cosmos.ts";
+import { flagMarkup, flagUrl, markColor } from "./flags.ts";
+import { linkMixesToEvents } from "./link.ts";
 import {
+  KIND_OPTIONS,
+  PLACE_OPTIONS,
+  eventStroke,
+  isKindFilter,
+  isPlaceFilter,
+  type KindFilter,
+  type PlaceFilter,
+} from "./regions.ts";
+import {
+  COSMOS_START,
+  FUTURE_END,
+  buildScale,
   formatGap,
   formatWhen,
-  quietGaps,
-  rebuildScale,
-  scaleAxisFromYear,
-  scaleYearFromAxis,
   yearFromIso,
-} from "./time";
+  type TimelineScale,
+} from "./time.ts";
 import type {
   EventArchive,
+  Link,
   Mix,
   MixArchive,
-  MixSource,
   WorldEvent,
   YearArchive,
   YearStat,
-} from "./types";
-
-const CATEGORY_COLOR: Record<string, string> = {
-  politics: "#e2b07a",
-  conflict: "#e07a8a",
-  disaster: "#e09a62",
-  climate: "#7dcea0",
-  health: "#8fd4ea",
-  science: "#b7a6f0",
-  sky: "#8fd4ea",
-  culture: "#d59ae0",
-  future: "#d59ae0",
-};
+} from "./types.ts";
+import {
+  drawableEvents,
+  eventMatchesQuery,
+  visibleEvents,
+  type Visibility,
+} from "./visibility.ts";
+import {
+  eraYears,
+  filterTravel,
+  markCamera,
+  searchTravel,
+  skipTravel,
+  yearCamera,
+  type Travel,
+} from "./view.ts";
 
 type MixNode = Mix & { kind: "mix"; x: number; y: number; year: number };
 type EventNode = WorldEvent & { kind: "event"; x: number; y: number };
@@ -54,8 +65,6 @@ const erasEl = document.querySelector<HTMLElement>(".eras")!;
 const skipsEl = document.querySelector<HTMLElement>(".skips")!;
 const statusEl = document.querySelector<HTMLElement>(".status")!;
 
-let mixesArchive: MixArchive;
-let eventsArchive: EventArchive;
 let yearsArchive: YearArchive;
 let mixes: Mix[] = [];
 let events: WorldEvent[] = [];
@@ -63,11 +72,22 @@ let yearStats: YearStat[] = [];
 let years: string[] = [];
 
 let windowDays = Number(windowSelect.value);
-let placeFilter: PlaceFilter = (placeSelect.value as PlaceFilter) || "all";
-let kindFilter: KindFilter = (kindSelect.value as KindFilter) || "all";
+let placeFilter: PlaceFilter = isPlaceFilter(placeSelect.value) ? placeSelect.value : "all";
+let kindFilter: KindFilter = isKindFilter(kindSelect.value) ? kindSelect.value : "all";
 let query = "";
 let selectedId: string | null = null;
 let transform = d3.zoomIdentity;
+let scale: TimelineScale = buildScale([]);
+let visibility: Visibility = visibleEvents({
+  events: [],
+  mixes: [],
+  place: "all",
+  kind: "all",
+  query: "",
+  selectedId: null,
+});
+let links: Link[] = [];
+let modelDirty = true;
 
 function dataUrl(name: string) {
   return new URL(`./data/${name}`, window.location.href).href;
@@ -79,29 +99,28 @@ async function loadJson<T>(name: string): Promise<T> {
   return (await response.json()) as T;
 }
 
-function eventMatchesFilters(event: WorldEvent) {
-  return matchesFilters(event, placeFilter, kindFilter);
+function fillSelect(select: HTMLSelectElement, options: { value: string; label: string }[], current: string) {
+  select.innerHTML = options
+    .map((option) => `<option value="${option.value}"${option.value === current ? " selected" : ""}>${option.label}</option>`)
+    .join("");
 }
 
-function refreshScale() {
-  rebuildScale([
-    ...mixes.map((mix) => yearFromIso(mix.postedAt)),
-    ...events.filter(eventMatchesFilters).map((event) => event.year),
-  ]);
+function refreshModel() {
+  visibility = visibleEvents({
+    events,
+    mixes,
+    place: placeFilter,
+    kind: kindFilter,
+    query,
+    selectedId,
+  });
+  scale = buildScale(visibility.landmarkYears);
+  links = linkMixesToEvents(mixes, visibility.linkable, windowDays);
+  modelDirty = false;
 }
 
-function eventPassesFilter(event: WorldEvent) {
-  if (selectedId === event.id) return true;
-  if (query && matches({ ...event, kind: "event" } as EventNode)) return true;
-  return eventMatchesFilters(event);
-}
-
-function eventVisible(event: WorldEvent, span: number) {
-  if (!eventPassesFilter(event)) return false;
-  if (span > 400 && event.weight < 3 && selectedId !== event.id && !(query && matches({ ...event, kind: "event" } as EventNode))) {
-    return false;
-  }
-  return true;
+function invalidateModel() {
+  modelDirty = true;
 }
 
 function size() {
@@ -112,9 +131,10 @@ function size() {
 function scales() {
   const { width } = size();
   const mixSpanPx = Math.max(width * 4.2, mixes.length * 42);
-  const mixAxis = scaleAxisFromYear(2027) - scaleAxisFromYear(2010);
-  const axisMin = scaleAxisFromYear(-13_800_000_000) - 1.5;
-  const axisMax = scaleAxisFromYear(2300) + 1.5;
+  const mixCamera = scale.mixCameraSpan();
+  const mixAxis = mixCamera.endAxis - mixCamera.startAxis;
+  const axisMin = scale.axisFromYear(COSMOS_START) - 1.5;
+  const axisMax = scale.axisFromYear(FUTURE_END) + 1.5;
   const rangeWidth = mixSpanPx * ((axisMax - axisMin) / mixAxis);
   const x = d3.scaleLinear().domain([axisMin, axisMax]).range([80, rangeWidth]);
   return { x };
@@ -127,127 +147,50 @@ function layout(x: d3.ScaleLinear<number, number>): Node[] {
       ...mix,
       kind: "mix",
       year,
-      x: x(scaleAxisFromYear(year)),
+      x: x(scale.axisFromYear(year)),
       y: -36 - (i % 5) * 34,
     };
   });
   const eventNodes: EventNode[] = events.map((event, i) => ({
     ...event,
     kind: "event",
-    x: x(scaleAxisFromYear(event.year)),
+    x: x(scale.axisFromYear(event.year)),
     y: 52 + (i % 4) * 34,
   }));
   const yearNodes: YearNode[] = yearStats.map((stat) => ({
     ...stat,
     kind: "year",
     id: `year-${stat.year}`,
-    x: x(scaleAxisFromYear(stat.year + 0.5)),
+    x: x(scale.axisFromYear(stat.year + 0.5)),
     y: 0,
   }));
   return [...mixNodes, ...eventNodes, ...yearNodes];
 }
 
-function visibleYears(scale: d3.ScaleLinear<number, number>, width: number) {
-  const startYear = scaleYearFromAxis(scale.invert(0));
-  const endYear = scaleYearFromAxis(scale.invert(width));
+function visibleYears(zoomedX: d3.ScaleLinear<number, number>, width: number) {
+  const startYear = scale.yearFromAxis(zoomedX.invert(0));
+  const endYear = scale.yearFromAxis(zoomedX.invert(width));
   return { startYear, endYear, span: Math.max(1 / 365, endYear - startYear) };
 }
 
-function axisTicks(scale: d3.ScaleLinear<number, number>, width: number) {
-  const { startYear, endYear, span } = visibleYears(scale, width);
-  const ticks: { axis: number; label: string }[] = [];
-  if (span > 1_000_000) {
-    for (const event of events.filter((item) => item.year < 1000)) {
-      if (event.year < startYear || event.year > endYear) continue;
-      ticks.push({ axis: scaleAxisFromYear(event.year), label: event.title });
-    }
-    return ticks;
-  }
-  if (span > 80) {
-    const step = span > 400 ? 100 : span > 180 ? 50 : 20;
-    const first = Math.ceil(startYear / step) * step;
-    for (let year = first; year <= endYear; year += step) {
-      ticks.push({ axis: scaleAxisFromYear(year), label: String(year) });
-    }
-    return ticks;
-  }
-  if (span > 2.4) {
-    const first = Math.ceil(startYear);
-    for (let year = first; year <= endYear; year += 1) {
-      ticks.push({ axis: scaleAxisFromYear(year), label: String(year) });
-    }
-    return ticks;
-  }
-  if (span > 0.28) {
-    const start = new Date(Date.UTC(Math.floor(startYear), 0, 1));
-    const end = new Date(Date.UTC(Math.ceil(endYear), 11, 31));
-    for (const month of d3.timeMonth.range(start, end)) {
-      const year = yearFromIso(month.toISOString());
-      if (year < startYear || year > endYear) continue;
-      ticks.push({
-        axis: scaleAxisFromYear(year),
-        label: d3.timeFormat("%b %Y")(month),
-      });
-    }
-    return ticks;
-  }
-  const start = new Date(Date.UTC(Math.floor(startYear), 0, 1));
-  start.setUTCDate(start.getUTCDate() + Math.floor((startYear % 1) * 365));
-  const days = Math.ceil(span * 366) + 2;
-  for (let i = 0; i < days; i++) {
-    const day = new Date(start.getTime() + i * 86_400_000);
-    const year = yearFromIso(day.toISOString());
-    if (year < startYear || year > endYear) continue;
-    ticks.push({
-      axis: scaleAxisFromYear(year),
-      label: d3.timeFormat("%-d %b")(day),
-    });
-  }
-  return ticks;
-}
-
-function mixSources(mix: Mix): MixSource[] {
-  if (mix.sources?.length) return mix.sources;
-  const platform = mix.url.includes("mixcloud.com") ? "mixcloud" : "soundcloud";
+function mixHaystack(mix: Mix): string {
   return [
-    {
-      platform,
-      url: mix.url,
-      key: mix.mixcloudKey,
-    },
-  ];
-}
-
-function haystack(node: Node): string {
-  if (node.kind === "mix") {
-    return [
-      node.title,
-      node.genre,
-      node.artist,
-      node.postedAt,
-      ...(node.aliases ?? []),
-      ...mixSources(node).map((source) => `${source.platform} ${source.url}`),
-    ].join(" ");
-  }
-  if (node.kind === "event") {
-    return [
-      node.title,
-      node.summary,
-      node.region,
-      node.category,
-      node.wiki,
-      node.date,
-      String(node.year),
-      node.group ?? "",
-      node.speculative ? "imagined future" : "",
-    ].join(" ");
-  }
-  return `${node.year} births deaths wars`;
+    mix.title,
+    mix.genre,
+    mix.artist,
+    mix.postedAt,
+    ...(mix.aliases ?? []),
+    ...mix.sources.map((source) => `${source.platform} ${source.url}`),
+  ]
+    .join(" ")
+    .toLowerCase();
 }
 
 function matches(node: Node): boolean {
   if (!query) return true;
-  return haystack(node).toLowerCase().includes(query);
+  if (node.kind === "mix") return mixHaystack(node).includes(query);
+  if (node.kind === "event") return eventMatchesQuery(node, query);
+  return `${node.year} births deaths wars`.includes(query);
 }
 
 function searchHits(): Node[] {
@@ -305,12 +248,8 @@ function hideHover() {
   hover.innerHTML = "";
 }
 
-function flagMarkup(place: string, region: string) {
-  const url = flagUrl(place);
-  if (url) {
-    return `<img class="flag" src="${url}" alt="${escapeHtml(placeLabel(place, region))}" />`;
-  }
-  return `<span class="flag" style="display:inline-block;background:${markColor(place)}"></span>`;
+function eventMark(place: string, region: string) {
+  return flagMarkup(place, region, escapeHtml);
 }
 
 function compact(value: number) {
@@ -321,7 +260,7 @@ function compact(value: number) {
 }
 
 function render() {
-  refreshScale();
+  if (modelDirty) refreshModel();
   const { width, height } = size();
   const { x } = scales();
   const nodes = layout(x);
@@ -330,11 +269,6 @@ function render() {
     nodes.filter((n) => n.kind === "event").map((n) => [n.id, n as EventNode]),
   );
   const yearNodes = nodes.filter((n) => n.kind === "year") as YearNode[];
-  const links = linkMixesToEvents(
-    mixes,
-    events.filter((event) => eventPassesFilter(event)),
-    windowDays,
-  );
   const midY = height * 0.46;
 
   stage.attr("viewBox", `0 0 ${width} ${height}`);
@@ -342,8 +276,14 @@ function render() {
 
   const root = stage.append("g").attr("class", "viewport");
   const zoomedX = transform.rescaleX(x);
-  const { span } = visibleYears(zoomedX, width);
-  const ticks = axisTicks(zoomedX, width);
+  const { startYear, endYear, span } = visibleYears(zoomedX, width);
+  const ticks = scale.ticks(
+    startYear,
+    endYear,
+    span,
+    events.map((event) => ({ year: event.year, title: event.title })),
+  );
+  const drawable = new Set(drawableEvents(visibility.revealed, span, selectedId, query).map((event) => event.id));
 
   const axis = root.append("g").attr("class", "axis").attr("transform", `translate(0,${midY})`);
   axis
@@ -351,7 +291,7 @@ function render() {
     .attr("x1", 0)
     .attr("x2", width)
     .attr("stroke", "rgba(236,231,247,0.28)");
-  for (const gap of quietGaps()) {
+  for (const gap of scale.quietGaps()) {
     const x1 = zoomedX(gap.startAxis);
     const x2 = zoomedX(gap.endAxis);
     if (x2 < 0 || x1 > width || x2 - x1 < 28) continue;
@@ -425,7 +365,7 @@ function render() {
   for (const link of links) {
     const mix = mixById.get(link.mixId);
     const event = eventById.get(link.eventId);
-    if (!mix || !event || !eventPassesFilter(event)) continue;
+    if (!mix || !event || !drawable.has(event.id)) continue;
     const active = !selectedId || link.mixId === selectedId || link.eventId === selectedId;
     const visible = matches(mix) && matches(event);
     const x1 = transform.applyX(mix.x);
@@ -443,7 +383,7 @@ function render() {
   for (const event of eventById.values()) {
     const cx = transform.applyX(event.x);
     if (cx < -40 || cx > width + 40) continue;
-    if (!eventVisible(event, span)) continue;
+    if (!drawable.has(event.id)) continue;
     const dim = (selectedId && !linkedEvents.has(event.id)) || !matches(event);
     const g = eventLayer
       .append("g")
@@ -456,7 +396,7 @@ function render() {
       })
       .on("pointerenter", (ev) => {
         showHover(
-          `${flagMarkup(event.place, event.region)}<h2>${escapeHtml(event.title)}</h2><p>${escapeHtml(
+          `${eventMark(event.place, event.region)}<h2>${escapeHtml(event.title)}</h2><p>${escapeHtml(
             formatWhen(event.year, event.date),
           )} · ${escapeHtml(event.region)}</p><p>${escapeHtml(event.summary)}</p>`,
           ev.clientX,
@@ -472,7 +412,7 @@ function render() {
       .attr("height", 18)
       .attr("rx", 3)
       .attr("fill", "#070612")
-      .attr("stroke", CATEGORY_COLOR[event.category] ?? "#e2b07a")
+      .attr("stroke", eventStroke(event))
       .attr("stroke-width", selectedId === event.id ? 2 : 1);
     if (url) {
       g.append("image")
@@ -619,8 +559,14 @@ function yearHover(stat: YearStat) {
   return `<h2>${stat.year}</h2><p>${compact(stat.births)} births · ${compact(stat.deaths)} deaths worldwide</p>${wars}${projected}`;
 }
 
+function nearbyLabel(days: number, fallback: boolean) {
+  const unit = `${days} day${days === 1 ? "" : "s"}`;
+  return fallback ? `${unit} away, outside the link window` : `${unit} away`;
+}
+
 function select(id: string | null) {
   selectedId = id;
+  invalidateModel();
   hideHover();
   render();
   if (!id) {
@@ -631,17 +577,12 @@ function select(id: string | null) {
   const mix = mixes.find((m) => m.id === id);
   const event = events.find((e) => e.id === id);
   const stat = yearStats.find((row) => `year-${row.year}` === id);
-  const links = linkMixesToEvents(
-    mixes,
-    events.filter((event) => eventPassesFilter(event)),
-    windowDays,
-  );
   detail.hidden = false;
   if (mix) {
     const related = links
       .filter((l) => l.mixId === mix.id)
-      .map((l) => ({ event: events.find((e) => e.id === l.eventId)!, days: l.days }));
-    const sources = mixSources(mix);
+      .map((l) => ({ event: events.find((e) => e.id === l.eventId)!, days: l.days, fallback: l.fallback }));
+    const sources = mix.sources;
     const players = sources
       .map((source) => {
         if (source.platform === "mixcloud") {
@@ -671,7 +612,7 @@ function select(id: string | null) {
         ${related
           .map(
             (row) =>
-              `<li>${flagMarkup(row.event.place, row.event.region)} <button type="button" data-jump="${row.event.id}">${escapeHtml(row.event.title)}</button> · ${row.days} day${row.days === 1 ? "" : "s"} away</li>`,
+              `<li>${eventMark(row.event.place, row.event.region)} <button type="button" data-jump="${row.event.id}">${escapeHtml(row.event.title)}</button> · ${nearbyLabel(row.days, row.fallback)}</li>`,
           )
           .join("")}
       </ul>
@@ -679,10 +620,10 @@ function select(id: string | null) {
   } else if (event) {
     const related = links
       .filter((l) => l.eventId === event.id)
-      .map((l) => ({ mix: mixes.find((m) => m.id === l.mixId)!, days: l.days }));
+      .map((l) => ({ mix: mixes.find((m) => m.id === l.mixId)!, days: l.days, fallback: l.fallback }));
     detail.innerHTML = `
       <button class="close" type="button" aria-label="Close">Close</button>
-      ${flagMarkup(event.place, event.region)}
+      ${eventMark(event.place, event.region)}
       <h2>${escapeHtml(event.title)}</h2>
       <p class="meta">${formatWhen(event.year, event.date)} · ${escapeHtml(event.region)}${
         event.speculative ? " · imagined future" : ""
@@ -696,7 +637,7 @@ function select(id: string | null) {
             ? related
                 .map(
                   (row) =>
-                    `<li><button type="button" data-jump="${row.mix.id}">${escapeHtml(row.mix.title)}</button> · ${row.days} day${row.days === 1 ? "" : "s"} later or earlier</li>`,
+                    `<li><button type="button" data-jump="${row.mix.id}">${escapeHtml(row.mix.title)}</button> · ${nearbyLabel(row.days, row.fallback)}</li>`,
                 )
                 .join("")
             : "<li>No mix landed inside the current window. Widen the link window to see more.</li>"
@@ -738,10 +679,12 @@ function escapeHtml(value: string) {
 function jumpToAxis(axis: number, k = 1, keepSelection = false) {
   if (!keepSelection) {
     selectedId = null;
+    invalidateModel();
     detail.hidden = true;
     detail.innerHTML = "";
   }
   hideHover();
+  if (modelDirty) refreshModel();
   const { x } = scales();
   const { width } = size();
   const next = d3.zoomIdentity.translate(width / 2 - x(axis) * k, 0).scale(k);
@@ -751,36 +694,47 @@ function jumpToAxis(axis: number, k = 1, keepSelection = false) {
 }
 
 function fitYears(startYear: number, endYear: number, pad = 90) {
+  if (modelDirty) refreshModel();
   const { x } = scales();
   const { width } = size();
-  refreshScale();
-  const start = scaleAxisFromYear(Math.min(startYear, endYear));
-  const end = scaleAxisFromYear(Math.max(startYear, endYear));
+  const start = scale.axisFromYear(Math.min(startYear, endYear));
+  const end = scale.axisFromYear(Math.max(startYear, endYear));
   const span = Math.max(0.02, x(end) - x(start));
   const k = Math.min(36, Math.max(0.02, (width - pad) / span));
   jumpToAxis((start + end) / 2, k);
 }
 
-function jumpToId(id: string) {
-  refreshScale();
+function jumpToId(id: string, keepSelection = true) {
+  if (modelDirty) refreshModel();
   const mix = mixes.find((item) => item.id === id);
   if (mix) {
-    jumpToAxis(scaleAxisFromYear(yearFromIso(mix.postedAt)), 2.4, true);
+    jumpToAxis(scale.axisFromYear(yearFromIso(mix.postedAt)), 2.4, keepSelection);
     return;
   }
   const event = events.find((item) => item.id === id);
   if (event) {
-    jumpToAxis(scaleAxisFromYear(event.year), event.year < 1000 ? 0.4 : 2.2, true);
+    const camera = markCamera(event.year, event.year < 1000);
+    jumpToAxis(scale.axisFromYear(camera.axis), camera.k, keepSelection);
   }
 }
 
+function applyTravel(travel: Travel | null) {
+  if (!travel) return;
+  if (travel.kind === "mark") {
+    jumpToId(travel.id, travel.keepSelection);
+    return;
+  }
+  fitYears(travel.start, travel.end, travel.pad);
+}
+
 function jumpToYear(year: string) {
-  refreshScale();
   yearsEl.querySelectorAll("button").forEach((btn) => {
     btn.setAttribute("aria-current", btn.dataset.year === year ? "true" : "false");
   });
   erasEl.querySelectorAll("button").forEach((btn) => btn.removeAttribute("aria-current"));
-  jumpToAxis(scaleAxisFromYear(Number(year) + 0.45), 1);
+  const camera = yearCamera(Number(year));
+  if (modelDirty) refreshModel();
+  jumpToAxis(scale.axisFromYear(camera.axis), camera.k);
 }
 
 function jumpToEra(era: string) {
@@ -788,25 +742,9 @@ function jumpToEra(era: string) {
     btn.setAttribute("aria-current", btn.dataset.era === era ? "true" : "false");
   });
   yearsEl.querySelectorAll("button").forEach((btn) => btn.removeAttribute("aria-current"));
-  if (era === "cosmos") {
-    const first = events[0]?.year ?? -13_800_000_000;
-    const last = events[events.length - 1]?.year ?? 2300;
-    fitYears(first, last, 120);
-    erasEl.querySelectorAll("button").forEach((btn) => {
-      btn.setAttribute("aria-current", btn.dataset.era === era ? "true" : "false");
-    });
-    return;
-  }
-  if (era === "future") {
-    fitYears(2031, 2300, 110);
-    erasEl.querySelectorAll("button").forEach((btn) => {
-      btn.setAttribute("aria-current", btn.dataset.era === era ? "true" : "false");
-    });
-    return;
-  }
-  const firstMix = yearFromIso(mixes[0]?.postedAt ?? "2011-01-01");
-  const lastMix = yearFromIso(mixes[mixes.length - 1]?.postedAt ?? "2026-12-31");
-  fitYears(Math.floor(firstMix) - 0.2, Math.ceil(lastMix) + 0.2, 110);
+  const mixYears = mixes.map((mix) => yearFromIso(mix.postedAt));
+  const focus = eraYears(era, events, mixYears);
+  fitYears(focus.start, focus.end, focus.pad);
   erasEl.querySelectorAll("button").forEach((btn) => {
     btn.setAttribute("aria-current", btn.dataset.era === era ? "true" : "false");
   });
@@ -834,13 +772,10 @@ searchInput.addEventListener("input", () => {
   if (query) {
     yearsEl.querySelectorAll("button").forEach((btn) => btn.removeAttribute("aria-current"));
     erasEl.querySelectorAll("button").forEach((btn) => btn.removeAttribute("aria-current"));
-    const hits = searchHits();
-    if (hits.length === 1) {
-      jumpToId(hits[0].id);
-    } else if (hits.length > 1) {
-      const yearsHit = hits.map((node) => (node.kind === "mix" ? node.year : node.year));
-      fitYears(Math.min(...yearsHit) - 0.15, Math.max(...yearsHit) + 0.15, 120);
-    }
+    invalidateModel();
+    applyTravel(searchTravel(searchHits().map((node) => ({ id: node.id, year: node.year }))));
+  } else {
+    invalidateModel();
   }
   render();
 });
@@ -866,18 +801,18 @@ document.addEventListener("click", (event) => {
 
 windowSelect.addEventListener("change", () => {
   windowDays = Number(windowSelect.value);
+  invalidateModel();
   render();
   if (selectedId) select(selectedId);
 });
 
 function applyEventFilters() {
-  placeFilter = (placeSelect.value as PlaceFilter) || "all";
-  kindFilter = (kindSelect.value as KindFilter) || "all";
+  placeFilter = isPlaceFilter(placeSelect.value) ? placeSelect.value : "all";
+  kindFilter = isKindFilter(kindSelect.value) ? kindSelect.value : "all";
   yearsEl.querySelectorAll("button").forEach((btn) => btn.removeAttribute("aria-current"));
-  refreshScale();
-  const matching = events.filter(eventMatchesFilters);
-  const filtered = placeFilter !== "all" || kindFilter !== "all";
-  if (!matching.length) {
+  invalidateModel();
+  refreshModel();
+  if (!visibility.matching.length) {
     statusEl.hidden = false;
     statusEl.textContent = "No events match this place and kind.";
     render();
@@ -885,39 +820,20 @@ function applyEventFilters() {
   }
   statusEl.hidden = true;
   statusEl.textContent = "";
-  const mixYears = matching.filter((event) => event.year >= 2010 && event.year <= 2027);
-  const focus = mixYears.length ? mixYears : matching;
-  if (filtered) {
-    fitYears(
-      Math.min(...focus.map((event) => event.year)),
-      Math.max(...focus.map((event) => event.year)),
-      120,
-    );
-  } else {
-    render();
-  }
+  const travel = filterTravel(visibility.matching, placeFilter !== "all" || kindFilter !== "all");
+  if (travel) applyTravel(travel);
+  else render();
 }
 
 function viewCenterYear() {
   const { width } = size();
   const { x } = scales();
-  return scaleYearFromAxis(transform.rescaleX(x).invert(width / 2));
+  return scale.yearFromAxis(transform.rescaleX(x).invert(width / 2));
 }
 
 function skipToMark(direction: number) {
-  refreshScale();
-  const marks = [
-    ...mixes.map((mix) => ({ year: yearFromIso(mix.postedAt), id: mix.id })),
-    ...events.filter(eventMatchesFilters).map((event) => ({ year: event.year, id: event.id })),
-  ].sort((a, b) => a.year - b.year);
-  if (!marks.length) return;
-  const center = viewCenterYear();
-  const next =
-    direction > 0
-      ? marks.find((mark) => mark.year > center + 1 / 400)
-      : [...marks].reverse().find((mark) => mark.year < center - 1 / 400);
-  if (!next) return;
-  jumpToId(next.id);
+  if (modelDirty) refreshModel();
+  applyTravel(skipTravel(visibility.skipMarks, viewCenterYear(), direction));
 }
 
 placeSelect.addEventListener("change", applyEventFilters);
@@ -956,8 +872,10 @@ window.addEventListener("keydown", (event) => {
 });
 
 async function boot() {
-  mixesArchive = await loadJson<MixArchive>("mixes.json");
-  eventsArchive = await loadJson<EventArchive>("events.json");
+  fillSelect(placeSelect, PLACE_OPTIONS, placeFilter);
+  fillSelect(kindSelect, KIND_OPTIONS, kindFilter);
+  const mixesArchive = await loadJson<MixArchive>("mixes.json");
+  const eventsArchive = await loadJson<EventArchive>("events.json");
   yearsArchive = await loadJson<YearArchive>("year-stats.json");
   mixes = mixesArchive.tracks.slice().sort((a, b) => Date.parse(a.postedAt) - Date.parse(b.postedAt));
   events = eventsArchive.events.slice().sort((a, b) => a.year - b.year);
@@ -966,7 +884,8 @@ async function boot() {
   yearsEl.innerHTML = years
     .map((year) => `<button type="button" data-year="${year}">${year}</button>`)
     .join("");
-  refreshScale();
+  invalidateModel();
+  refreshModel();
   render();
   jumpToYear(years[years.length - 1] ?? "2026");
 }

@@ -27,9 +27,16 @@ export function markColor(place: string): string {
 
 export function placeLabel(place: string, region: string): string {
   if (place === "un") return region || "World";
-  if (place === "science") return "Science";
   if (place === "space") return "Space";
   if (place === "cosmos") return "Cosmos";
   if (place === "future") return "Imagined future";
   return region;
+}
+
+export function flagMarkup(place: string, region: string, escapeHtml: (value: string) => string): string {
+  const url = flagUrl(place);
+  if (url) {
+    return `<img class="flag" src="${url}" alt="${escapeHtml(placeLabel(place, region))}" />`;
+  }
+  return `<span class="flag" style="display:inline-block;background:${markColor(place)}"></span>`;
 }

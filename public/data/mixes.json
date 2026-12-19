@@ -1994,9 +1994,7 @@
       ],
       "aliases": [
         "Space Hookers"
-      ],
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/space-hookers/",
-      "mixcloudKey": "/jimmybrs/space-hookers/"
+      ]
     },
     {
       "id": "mc-pieces-mix",
@@ -2009,8 +2007,6 @@
       "genre": "Music",
       "plays": 53,
       "comments": 0,
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/pieces-mix/",
-      "mixcloudKey": "/jimmybrs/pieces-mix/",
       "sources": [
         {
           "platform": "mixcloud",
@@ -2102,8 +2098,6 @@
       "genre": "Deep Tech House",
       "plays": 21,
       "comments": 0,
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/harmonix/",
-      "mixcloudKey": "/jimmybrs/harmonix/",
       "sources": [
         {
           "platform": "mixcloud",
@@ -2303,8 +2297,6 @@
       "genre": "Rocktronica",
       "plays": 27,
       "comments": 0,
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/carry-atlas/",
-      "mixcloudKey": "/jimmybrs/carry-atlas/",
       "sources": [
         {
           "platform": "mixcloud",
@@ -2324,8 +2316,6 @@
       "genre": "Techno",
       "plays": 21,
       "comments": 0,
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/tornado-horse/",
-      "mixcloudKey": "/jimmybrs/tornado-horse/",
       "sources": [
         {
           "platform": "mixcloud",
@@ -2345,8 +2335,6 @@
       "genre": "Techno",
       "plays": 9,
       "comments": 0,
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/horsey-schmorsey-son-of-tornado/",
-      "mixcloudKey": "/jimmybrs/horsey-schmorsey-son-of-tornado/",
       "sources": [
         {
           "platform": "mixcloud",
@@ -2366,8 +2354,6 @@
       "genre": "Nu Disco Indie Dance",
       "plays": 34,
       "comments": 0,
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/the-mansion-project/",
-      "mixcloudKey": "/jimmybrs/the-mansion-project/",
       "sources": [
         {
           "platform": "mixcloud",
@@ -2387,8 +2373,6 @@
       "genre": "Minimal techno",
       "plays": 18,
       "comments": 0,
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/cabin-fever/",
-      "mixcloudKey": "/jimmybrs/cabin-fever/",
       "sources": [
         {
           "platform": "mixcloud",
@@ -2408,8 +2392,6 @@
       "genre": "Deep Tech House",
       "plays": 8,
       "comments": 0,
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/monolith-from-mars/",
-      "mixcloudKey": "/jimmybrs/monolith-from-mars/",
       "sources": [
         {
           "platform": "mixcloud",
@@ -2429,8 +2411,6 @@
       "genre": "Deep Tech House",
       "plays": 17,
       "comments": 0,
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/the-stately-blackwaller/",
-      "mixcloudKey": "/jimmybrs/the-stately-blackwaller/",
       "sources": [
         {
           "platform": "mixcloud",
@@ -2463,9 +2443,7 @@
       ],
       "aliases": [
         "Vertiginity"
-      ],
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/vertiginity/",
-      "mixcloudKey": "/jimmybrs/vertiginity/"
+      ]
     },
     {
       "id": "pinkfission",
@@ -2488,9 +2466,7 @@
           "url": "https://www.mixcloud.com/jimmybrs/weird-fissures/",
           "key": "/jimmybrs/weird-fissures/"
         }
-      ],
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/weird-fissures/",
-      "mixcloudKey": "/jimmybrs/weird-fissures/"
+      ]
     },
     {
       "id": "jaccuse",
@@ -2516,9 +2492,7 @@
       ],
       "aliases": [
         "J'ACCUSE"
-      ],
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/jaccuse/",
-      "mixcloudKey": "/jimmybrs/jaccuse/"
+      ]
     },
     {
       "id": "redonruby",
@@ -2541,9 +2515,7 @@
           "url": "https://www.mixcloud.com/jimmybrs/red-on-ruby-lynchesque/",
           "key": "/jimmybrs/red-on-ruby-lynchesque/"
         }
-      ],
-      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/red-on-ruby-lynchesque/",
-      "mixcloudKey": "/jimmybrs/red-on-ruby-lynchesque/"
+      ]
     }
   ],
   "sources": {

@@ -43,6 +43,6 @@ Open http://127.0.0.1:5173
 - Quiet stretches of years, decades, or millennia are compressed, with Earlier and Later skipping to the next mix or event
 - Click a mix to play it, or click an event to see which mixes landed nearby
 
-The archive is plain JSON in `public/data/`. At a few hundred events that is smaller and faster than a SQLite or WASM database: the browser keeps the list in memory, and the timeline only draws events that are on screen and, when zoomed far out, the heavier marks.
+The published archive is plain JSON in `public/data/`. Source catalogues stay in `src/data/`. `npm run archive` compiles events and copies mixes and year stats into `public/data/` without rewriting the source catalogues. At a few hundred events that is smaller and faster than a SQLite or WASM database: the browser keeps the list in memory, and the timeline only draws events that are on screen and, when zoomed far out, the heavier marks.
 
-`npm run scrape` opens the tracks page, scrolls until the list finishes loading, then merges Mixcloud. `npm run mixcloud` refreshes just the Mixcloud merge in `src/data/mixes.json`.
+`npm run scrape` opens the tracks page, scrolls until the list finishes loading, then merges Mixcloud and publishes the archive. `npm run mixcloud` refreshes just the Mixcloud merge and republishes.

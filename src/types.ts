@@ -16,9 +16,7 @@ export type Mix = {
   plays: number;
   comments: number;
   aliases?: string[];
-  mixcloudUrl?: string;
-  mixcloudKey?: string;
-  sources?: MixSource[];
+  sources: MixSource[];
 };
 
 export type MixArchive = {
@@ -81,4 +79,5 @@ export type Link = {
   mixId: string;
   eventId: string;
   days: number;
+  fallback: boolean;
 };

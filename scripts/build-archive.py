@@ -58,15 +58,21 @@ def event(
     return row
 
 
+KINDS = {"world", "sky", "nation", "invention", "plague", "prehistory", "future"}
+
+
 def infer_group(row: dict) -> str:
+    """Fill a missing kind. Authored source groups stay, because the fallback rules are incomplete."""
     if row.get("speculative"):
         return "future"
-    if row.get("group"):
+    if row.get("group") in KINDS:
         return row["group"]
-    if row["place"] in {"cosmos", "space"} or row["year"] < 1000:
-        return "prehistory" if row["year"] < 1500 else "sky"
     if row["category"] == "health":
         return "plague"
+    if row["place"] in {"cosmos", "space"}:
+        return "prehistory" if row["year"] < 1500 else "sky"
+    if row["year"] < 1000:
+        return "prehistory"
     if row["id"] in {"moon-landing", "higgs", "curiosity-mars", "artemis-ii", "spacex-ipo"}:
         return "sky"
     if row["category"] == "science":
@@ -498,11 +504,11 @@ def main() -> None:
         "events": events,
     }
     text = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
-    (SRC / "events.json").write_text(text)
     (PUBLIC / "events.json").write_text(text)
     for name in ("mixes.json", "year-stats.json"):
         (PUBLIC / name).write_text((SRC / name).read_text())
-    print(f"Wrote {len(events)} events ({len(extra)} newly added) to {PUBLIC / 'events.json'}")
+    added = ", ".join(row["id"] for row in extra) if extra else "none"
+    print(f"Wrote {len(events)} events ({len(extra)} newly added: {added}) to {PUBLIC / 'events.json'}")
 
 
 if __name__ == "__main__":
