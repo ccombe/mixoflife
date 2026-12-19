@@ -121,3 +121,5 @@ await mkdir(path.dirname(PUBLIC_OUT), { recursive: true });
 await writeFile(OUT, payload);
 await writeFile(PUBLIC_OUT, payload);
 console.log(`Wrote ${cleaned.length} tracks to ${OUT}`);
+const { mergeMixcloud } = await import("./merge-mixcloud.mjs");
+await mergeMixcloud();

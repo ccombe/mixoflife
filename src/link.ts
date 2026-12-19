@@ -12,15 +12,16 @@ export function linkMixesToEvents(
   windowDays: number,
 ): Link[] {
   const links: Link[] = [];
+  const dated = events.filter((event) => Number.isFinite(Date.parse(event.date)) && !event.speculative);
   for (const mix of mixes) {
-    const nearby = events
+    const nearby = dated
       .map((event) => ({ event, days: daysBetween(mix.postedAt, event.date) }))
       .filter((row) => row.days <= windowDays)
       .sort((a, b) => a.days - b.days || b.event.weight - a.event.weight);
 
     const chosen = nearby.slice(0, 4);
     if (chosen.length === 0) {
-      const nearest = events
+      const nearest = dated
         .map((event) => ({ event, days: daysBetween(mix.postedAt, event.date) }))
         .sort((a, b) => a.days - b.days)[0];
       if (nearest) chosen.push(nearest);

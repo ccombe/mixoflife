@@ -1,0 +1,25 @@
+{
+  "note": "World yearly births and deaths from UN World Population Prospects 2024, as published by Our World in Data. Armed conflicts and wars from UCDP/PRIO Armed Conflict Dataset 26.1, years through 2025. 2026 conflict counts are not yet published.",
+  "sources": {
+    "birthsDeaths": "https://ourworldindata.org/grapher/births-and-deaths-projected-to-2100",
+    "conflicts": "https://ucdp.uu.se/downloads/"
+  },
+  "years": [
+    {"year":2011,"births":143878780,"deaths":54581440,"birthsProjected":false,"deathsProjected":false,"conflicts":37,"wars":7},
+    {"year":2012,"births":146054880,"deaths":54794788,"birthsProjected":false,"deathsProjected":false,"conflicts":33,"wars":6},
+    {"year":2013,"births":145014780,"deaths":55092620,"birthsProjected":false,"deathsProjected":false,"conflicts":39,"wars":7},
+    {"year":2014,"births":145268260,"deaths":55545320,"birthsProjected":false,"deathsProjected":false,"conflicts":46,"wars":13},
+    {"year":2015,"births":144333950,"deaths":56305970,"birthsProjected":false,"deathsProjected":false,"conflicts":54,"wars":11},
+    {"year":2016,"births":144854100,"deaths":56756910,"birthsProjected":false,"deathsProjected":false,"conflicts":54,"wars":12},
+    {"year":2017,"births":143601810,"deaths":57572256,"birthsProjected":false,"deathsProjected":false,"conflicts":54,"wars":10},
+    {"year":2018,"births":140332740,"deaths":57792804,"birthsProjected":false,"deathsProjected":false,"conflicts":52,"wars":6},
+    {"year":2019,"births":138596780,"deaths":58354932,"birthsProjected":false,"deathsProjected":false,"conflicts":57,"wars":7},
+    {"year":2020,"births":134719620,"deaths":63546316,"birthsProjected":false,"deathsProjected":false,"conflicts":57,"wars":8},
+    {"year":2021,"births":133448840,"deaths":69728100,"birthsProjected":false,"deathsProjected":false,"conflicts":54,"wars":5},
+    {"year":2022,"births":132475390,"deaths":62278628,"birthsProjected":false,"deathsProjected":false,"conflicts":56,"wars":8},
+    {"year":2023,"births":132110264,"deaths":61651610,"birthsProjected":false,"deathsProjected":false,"conflicts":59,"wars":9},
+    {"year":2024,"births":132405930,"deaths":62389496,"birthsProjected":true,"deathsProjected":true,"conflicts":59,"wars":11},
+    {"year":2025,"births":132399176,"deaths":63135984,"birthsProjected":true,"deathsProjected":true,"conflicts":65,"wars":13},
+    {"year":2026,"births":132503470,"deaths":63637310,"birthsProjected":true,"deathsProjected":true,"conflicts":null,"wars":null}
+  ]
+}

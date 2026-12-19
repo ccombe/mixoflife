@@ -3,7 +3,7 @@
   "scrapedAt": "2026-12-19T08:19:15.235Z",
   "method": "playwright-dom",
   "artist": {
-    "name": "Jimmy Br\u00fbs",
+    "name": "Jimmy Brûs",
     "location": "Sydney, Australia",
     "profile": "https://soundcloud.com/jimmybrus"
   },
@@ -13,204 +13,306 @@
       "title": "Hypnautic",
       "permalink": "/jimmybrus/hypnautic",
       "url": "https://soundcloud.com/jimmybrus/hypnautic",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2026-12-18T07:17:03.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-kgT9XGbWsEqHMmHZ-8S6xrw-t200x200.jpg",
       "genre": "Deep House",
       "plays": 8,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/hypnautic"
+        }
+      ]
     },
     {
       "id": "innerboom",
       "title": "Innerboom",
       "permalink": "/jimmybrus/innerboom",
       "url": "https://soundcloud.com/jimmybrus/innerboom",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2026-11-25T03:55:07.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-tblDO9jgSX7nXJXY-XE2irA-t200x200.jpg",
       "genre": "Electronic",
       "plays": 19,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/innerboom"
+        }
+      ]
     },
     {
       "id": "mythematics",
       "title": "Mythematics",
       "permalink": "/jimmybrus/mythematics",
       "url": "https://soundcloud.com/jimmybrus/mythematics",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2026-11-11T09:24:07.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-TQWegLBokIzEsWR5-GzmRNQ-t200x200.jpg",
       "genre": "Deep House",
       "plays": 19,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/mythematics"
+        }
+      ]
     },
     {
       "id": "spring-affair",
       "title": "Spring Affair",
       "permalink": "/jimmybrus/spring-affair",
       "url": "https://soundcloud.com/jimmybrus/spring-affair",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2026-10-07T08:38:14.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-aUMzRYFm9dA6mry5-4gZJUA-t200x200.jpg",
       "genre": "House",
       "plays": 35,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/spring-affair"
+        }
+      ]
     },
     {
       "id": "songbird",
       "title": "Songbird",
       "permalink": "/jimmybrus/songbird",
       "url": "https://soundcloud.com/jimmybrus/songbird",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2026-08-19T06:07:45.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-1vaZSJ8NxwjkFk7g-GUoENg-t200x200.jpg",
       "genre": "Deep House",
       "plays": 888,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/songbird"
+        }
+      ]
     },
     {
       "id": "seacoia-voyage-ii",
       "title": "SeaCoia - Voyage II",
       "permalink": "/jimmybrus/seacoia-voyage-ii",
       "url": "https://soundcloud.com/jimmybrus/seacoia-voyage-ii",
-      "artist": "Jimmy Br\u00fbs, Vixxie",
+      "artist": "Jimmy Brûs, Vixxie",
       "postedAt": "2026-07-30T06:27:03.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-fHLUcL5zTKJLiS1A-Cyw9Yw-t200x200.jpg",
       "genre": "Electronic",
       "plays": 28,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/seacoia-voyage-ii"
+        }
+      ]
     },
     {
       "id": "photos-in-the-dark",
       "title": "Photos in the dark",
       "permalink": "/jimmybrus/photos-in-the-dark",
       "url": "https://soundcloud.com/jimmybrus/photos-in-the-dark",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2026-05-25T09:38:52.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-a46kDnBC9BR3NFzG-223mFQ-t200x200.png",
       "genre": "Deep House",
       "plays": 49,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/photos-in-the-dark"
+        }
+      ]
     },
     {
       "id": "chillerman",
       "title": "Chillerman",
       "permalink": "/jimmybrus/chillerman",
       "url": "https://soundcloud.com/jimmybrus/chillerman",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2026-05-05T09:35:11.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-alBS8KSHoaD58yYY-4Ihw2A-t200x200.jpg",
       "genre": "Electronic",
       "plays": 50,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/chillerman"
+        }
+      ]
     },
     {
       "id": "forever99",
       "title": "Forever99",
       "permalink": "/jimmybrus/forever99",
       "url": "https://soundcloud.com/jimmybrus/forever99",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2026-04-02T03:07:13.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-zyrW5mrWg0kNkMta-J1XKdA-t200x200.jpg",
       "genre": "Doom Folk",
       "plays": 29,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/forever99"
+        }
+      ]
     },
     {
       "id": "wmftld",
       "title": "wake me from this lucid dream",
       "permalink": "/jimmybrus/wmftld",
       "url": "https://soundcloud.com/jimmybrus/wmftld",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2026-03-12T03:48:38.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-fgmgLgraBzCA7zXj-CU83Fg-t200x200.jpg",
       "genre": "Deep House",
       "plays": 42,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/wmftld"
+        }
+      ]
     },
     {
       "id": "insitu",
       "title": "In Situ",
       "permalink": "/jimmybrus/insitu",
       "url": "https://soundcloud.com/jimmybrus/insitu",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-12-20T05:49:44.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-xTZTyxRoOc0qpAE7-TWBz0Q-t200x200.jpg",
       "genre": "Electronic",
       "plays": 27,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/insitu"
+        }
+      ]
     },
     {
       "id": "quiet-the-rush",
       "title": "Quiet The Rush",
       "permalink": "/jimmybrus/quiet-the-rush",
       "url": "https://soundcloud.com/jimmybrus/quiet-the-rush",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-11-24T09:33:17.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-qzmzrB4zbYVbsDys-PjxDFA-t200x200.png",
       "genre": "Deep House",
       "plays": 87,
-      "comments": 3
+      "comments": 3,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/quiet-the-rush"
+        }
+      ]
     },
     {
       "id": "streetheart",
       "title": "Streetheart",
       "permalink": "/jimmybrus/streetheart",
       "url": "https://soundcloud.com/jimmybrus/streetheart",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-10-09T08:12:18.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-SDRHpkRhhGfkb1aC-OdNa7g-t200x200.jpg",
       "genre": "Deep House",
       "plays": 31,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/streetheart"
+        }
+      ]
     },
     {
       "id": "sofarforward",
       "title": "So Far Forward",
       "permalink": "/jimmybrus/sofarforward",
       "url": "https://soundcloud.com/jimmybrus/sofarforward",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-09-26T02:58:15.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-sNTYKLF5ytjbtRAr-beNQSA-t200x200.png",
       "genre": "Deep House",
       "plays": 48,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/sofarforward"
+        }
+      ]
     },
     {
       "id": "dark-spring",
       "title": "Dark Spring",
       "permalink": "/jimmybrus/dark-spring",
       "url": "https://soundcloud.com/jimmybrus/dark-spring",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-09-11T03:13:22.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-r1oumimzIr1zxLw6-izAGrQ-t200x200.png",
       "genre": "Electronic",
       "plays": 53,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/dark-spring"
+        }
+      ]
     },
     {
       "id": "universal-feeling",
       "title": "Universal Feeling",
       "permalink": "/jimmybrus/universal-feeling",
       "url": "https://soundcloud.com/jimmybrus/universal-feeling",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-08-12T10:26:36.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-x7BWqScccyfymgs6-DhX2dQ-t200x200.jpg",
       "genre": "Electronic",
       "plays": 28,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/universal-feeling"
+        }
+      ]
     },
     {
       "id": "electricity",
       "title": "Electric City",
       "permalink": "/jimmybrus/electricity",
       "url": "https://soundcloud.com/jimmybrus/electricity",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-07-10T01:58:11.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-1KHEseOn3YBJ8hoi-F9CMsg-t200x200.jpg",
       "genre": "Electronic",
       "plays": 89,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/electricity"
+        }
+      ]
     },
     {
       "id": "memento-mori",
@@ -222,43 +324,67 @@
       "artwork": "https://i1.sndcdn.com/artworks-LyD3lNGHLgka0aKl-Q4eHsA-t200x200.png",
       "genre": "Deep House",
       "plays": 60,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/memento-mori"
+        }
+      ]
     },
     {
       "id": "groove-core-2",
       "title": "Groove Core",
       "permalink": "/jimmybrus/groove-core-2",
       "url": "https://soundcloud.com/jimmybrus/groove-core-2",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-05-19T04:38:47.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-aDeQhB3KnvtiriXr-e0xzFA-t200x200.png",
       "genre": "Deep House",
       "plays": 64,
-      "comments": 3
+      "comments": 3,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/groove-core-2"
+        }
+      ]
     },
     {
       "id": "infinity-hotel",
       "title": "Infinity Hotel",
       "permalink": "/jimmybrus/infinity-hotel",
       "url": "https://soundcloud.com/jimmybrus/infinity-hotel",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-04-28T03:02:40.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-VE7reQ4gXtAVr6o8-q0ZsYQ-t200x200.png",
       "genre": "Electronic",
       "plays": 33,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/infinity-hotel"
+        }
+      ]
     },
     {
       "id": "whirling-dervish",
       "title": "Whirling Dervish",
       "permalink": "/jimmybrus/whirling-dervish",
       "url": "https://soundcloud.com/jimmybrus/whirling-dervish",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-04-02T04:36:42.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-2CVR4eygMQ0DRtYK-8cfmOw-t200x200.png",
       "genre": "Electronic",
       "plays": 67,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/whirling-dervish"
+        }
+      ]
     },
     {
       "id": "midnight-rodeo",
@@ -270,787 +396,1183 @@
       "artwork": "https://i1.sndcdn.com/artworks-hQtxuHJe9yIhfgxc-i7djqw-t200x200.png",
       "genre": "Deep House",
       "plays": 32,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/midnight-rodeo"
+        }
+      ]
     },
     {
       "id": "the-frontier-the-outpost-and-the-city",
       "title": "The Frontier, The Outpost, and The City.",
       "permalink": "/jimmybrus/the-frontier-the-outpost-and-the-city",
       "url": "https://soundcloud.com/jimmybrus/the-frontier-the-outpost-and-the-city",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-02-18T02:41:12.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-yg5f3YOiKFrRhu0k-cco1lg-t200x200.jpg",
       "genre": "Electronic",
       "plays": 41,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/the-frontier-the-outpost-and-the-city"
+        }
+      ]
     },
     {
       "id": "dave-yvonne-the-party-starts-now-wedding-mix",
       "title": "Dave + Yvonne - The Party Starts Now - 08/02/2025 (Wedding Mix)",
       "permalink": "/jimmybrus/dave-yvonne-the-party-starts-now-wedding-mix",
       "url": "https://soundcloud.com/jimmybrus/dave-yvonne-the-party-starts-now-wedding-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-02-13T09:14:27.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-RVlOn6PVw0mPokvO-yLn1Cw-t200x200.png",
       "genre": "Electronic",
       "plays": 64,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/dave-yvonne-the-party-starts-now-wedding-mix"
+        }
+      ]
     },
     {
       "id": "jupiter-symphony",
       "title": "Jupiter Symphony",
       "permalink": "/jimmybrus/jupiter-symphony",
       "url": "https://soundcloud.com/jimmybrus/jupiter-symphony",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2025-01-28T03:48:28.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-HSq46EyDRQCWBqyP-zl4jzw-t200x200.jpg",
       "genre": "Deep House",
       "plays": 35,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jupiter-symphony"
+        }
+      ]
     },
     {
       "id": "black-night-rocket",
       "title": "Black Night Rocket",
       "permalink": "/jimmybrus/black-night-rocket",
       "url": "https://soundcloud.com/jimmybrus/black-night-rocket",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-12-28T02:13:08.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-jG7hKqhs4D9F01Dp-AS1wsw-t200x200.png",
       "genre": "Electronic",
       "plays": 38,
-      "comments": 8
+      "comments": 8,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/black-night-rocket"
+        }
+      ]
     },
     {
       "id": "043273ea-3ae8-41dd-acfc-ab7766fe0461",
       "title": "Canned Beat",
       "permalink": "/jimmybrus/043273ea-3ae8-41dd-acfc-ab7766fe0461",
       "url": "https://soundcloud.com/jimmybrus/043273ea-3ae8-41dd-acfc-ab7766fe0461",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-12-14T05:36:59.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-Y0ympOeUlZXBF8Bp-559mxg-t200x200.png",
       "genre": "House",
       "plays": 54,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/043273ea-3ae8-41dd-acfc-ab7766fe0461"
+        }
+      ]
     },
     {
       "id": "fnkdrps-7",
       "title": "FNKDRPS #7",
       "permalink": "/jimmybrus/fnkdrps-7",
       "url": "https://soundcloud.com/jimmybrus/fnkdrps-7",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-11-27T06:13:04.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-fKXM9cEgfOX5ks9b-JW3bKQ-t200x200.png",
       "genre": "House",
       "plays": 62,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/fnkdrps-7"
+        }
+      ]
     },
     {
       "id": "strangevacation",
       "title": "Strange Vacation",
       "permalink": "/jimmybrus/strangevacation",
       "url": "https://soundcloud.com/jimmybrus/strangevacation",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-11-07T04:48:53.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-5OjmLmzLjLb0ASPR-q9UuvQ-t200x200.jpg",
       "genre": "Electronic",
       "plays": 89,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/strangevacation"
+        }
+      ]
     },
     {
       "id": "sash-x-subsonic-reprise",
       "title": "S*A*S*H + SUBSONIC | Watsons EQ",
       "permalink": "/jimmybrus/sash-x-subsonic-reprise",
       "url": "https://soundcloud.com/jimmybrus/sash-x-subsonic-reprise",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-11-01T05:38:26.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-MMGd3Qh3IVomOQzY-1s1wWA-t200x200.png",
       "genre": "Deep House",
       "plays": 512,
-      "comments": 9
+      "comments": 9,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/sash-x-subsonic-reprise"
+        }
+      ]
     },
     {
       "id": "live-at-deeper-rhythms",
       "title": "Deeper Rhythms @ Lord Gladstone",
       "permalink": "/jimmybrus/live-at-deeper-rhythms",
       "url": "https://soundcloud.com/jimmybrus/live-at-deeper-rhythms",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-08-26T07:22:27.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-y1H4lOf2bapAc6UJ-zWgyhw-t200x200.jpg",
       "genre": "Deep House",
       "plays": 31,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/live-at-deeper-rhythms"
+        }
+      ]
     },
     {
       "id": "euphorica",
       "title": "Euphorica",
       "permalink": "/jimmybrus/euphorica",
       "url": "https://soundcloud.com/jimmybrus/euphorica",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-07-19T04:18:57.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-ziZnDZ2jm1nhxZ4X-67aq7A-t200x200.jpg",
       "genre": "Deep House",
       "plays": 55,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/euphorica"
+        }
+      ]
     },
     {
       "id": "night-musik",
       "title": "Night Musik",
       "permalink": "/jimmybrus/night-musik",
       "url": "https://soundcloud.com/jimmybrus/night-musik",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-06-17T05:08:52.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-aKZWr52oyuY5fzK9-4S46TQ-t200x200.jpg",
       "genre": "Electronic",
       "plays": 36,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/night-musik"
+        }
+      ]
     },
     {
       "id": "states-of-matter-fire",
       "title": "States of Matter-Fire",
       "permalink": "/jimmybrus/states-of-matter-fire",
       "url": "https://soundcloud.com/jimmybrus/states-of-matter-fire",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-05-22T02:45:01.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-UTekGTXarEL69Pz2-WC3wXQ-t200x200.png",
       "genre": "Techno",
       "plays": 129,
-      "comments": 7
+      "comments": 7,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/states-of-matter-fire"
+        }
+      ]
     },
     {
       "id": "electro-light-1",
       "title": "Electro Light",
       "permalink": "/jimmybrus/electro-light-1",
       "url": "https://soundcloud.com/jimmybrus/electro-light-1",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-02-07T04:42:49.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-aGkE0GuwO2oFxpal-DDraVQ-t200x200.jpg",
       "genre": "Deep House",
       "plays": 106,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/electro-light-1"
+        }
+      ]
     },
     {
       "id": "back-of-beyond",
       "title": "Back of Beyond",
       "permalink": "/jimmybrus/back-of-beyond",
       "url": "https://soundcloud.com/jimmybrus/back-of-beyond",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-01-24T06:51:39.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-PtE2Tc1EcWHVsytI-JCBdgQ-t200x200.jpg",
       "genre": "Deep House",
       "plays": 57,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/back-of-beyond"
+        }
+      ]
     },
     {
       "id": "droems",
       "title": "Droems",
       "permalink": "/jimmybrus/droems",
       "url": "https://soundcloud.com/jimmybrus/droems",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2024-01-10T23:51:42.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-2rUqVFu3SJkMB1bz-1OLApQ-t200x200.jpg",
       "genre": "Electronic",
       "plays": 56,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/droems"
+        }
+      ]
     },
     {
       "id": "subsonic-music-festival-2023",
       "title": "Subsonic Music Festival  2023 | Barrington Tops",
       "permalink": "/jimmybrus/subsonic-music-festival-2023",
       "url": "https://soundcloud.com/jimmybrus/subsonic-music-festival-2023",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-12-23T05:53:18.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-wuZD4bbiCRW6gTKR-4CeVWw-t200x200.jpg",
       "genre": "Deep House",
       "plays": 185,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/subsonic-music-festival-2023"
+        }
+      ]
     },
     {
       "id": "radiance",
       "title": "Radiance",
       "permalink": "/jimmybrus/radiance",
       "url": "https://soundcloud.com/jimmybrus/radiance",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-11-02T23:51:32.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-E3azzl9CaUAmwp5k-WBA7Tw-t200x200.jpg",
       "genre": "Dream Vibrations",
       "plays": 57,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/radiance"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-fnkdrps-6",
       "title": "FNKDRPS #6",
       "permalink": "/jimmybrus/jimmy-brus-fnkdrps-6",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-fnkdrps-6",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-10-19T07:42:39.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-dC8RuJ52fYJWgzkQ-yOXuHQ-t200x200.jpg",
       "genre": "Jazz & Blues",
       "plays": 86,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-fnkdrps-6"
+        }
+      ]
     },
     {
       "id": "strange-company-mix-1-anirban-razzaque-jimmy-brus",
       "title": "Strange Company Mix #1 - Anirban Razzaque & Jimmy Brus",
       "permalink": "/jimmybrus/strange-company-mix-1-anirban-razzaque-jimmy-brus",
       "url": "https://soundcloud.com/jimmybrus/strange-company-mix-1-anirban-razzaque-jimmy-brus",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-10-10T23:29:20.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-cyX48IUl25tSS5mo-Q3xLoA-t200x200.jpg",
       "genre": "Deep Tech",
       "plays": 98,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/strange-company-mix-1-anirban-razzaque-jimmy-brus"
+        }
+      ]
     },
     {
       "id": "nightshade",
       "title": "Nightshade",
       "permalink": "/jimmybrus/nightshade",
       "url": "https://soundcloud.com/jimmybrus/nightshade",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-10-04T03:11:13.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-kLxJVIoZzRtm9PTK-TKLScg-t200x200.jpg",
       "genre": "Electronic",
       "plays": 48,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/nightshade"
+        }
+      ]
     },
     {
       "id": "sundayeuphony",
       "title": "Sunday Euphony",
       "permalink": "/jimmybrus/sundayeuphony",
       "url": "https://soundcloud.com/jimmybrus/sundayeuphony",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-09-26T13:47:39.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-8UWwrbqLmRyRhG4l-Jgd2Rg-t200x200.jpg",
       "genre": "Deep House",
       "plays": 339,
-      "comments": 3
+      "comments": 3,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/sundayeuphony"
+        }
+      ]
     },
     {
       "id": "sacred-groove-raveroo-1",
       "title": "Sacred Groove + Raveroo",
       "permalink": "/jimmybrus/sacred-groove-raveroo-1",
       "url": "https://soundcloud.com/jimmybrus/sacred-groove-raveroo-1",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-08-12T03:33:50.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-yxD4V3NtJdD224zN-n5hZKw-t200x200.jpg",
       "genre": "Electronic",
       "plays": 102,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/sacred-groove-raveroo-1"
+        }
+      ]
     },
     {
       "id": "sutra-subsonic-sunset",
       "title": "SUTRA + SUBSONIC | Watsons EQ",
       "permalink": "/jimmybrus/sutra-subsonic-sunset",
       "url": "https://soundcloud.com/jimmybrus/sutra-subsonic-sunset",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-07-26T06:27:34.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-oEeJIhN9rCqESCAu-X2XbHA-t200x200.jpg",
       "genre": "Deep House",
       "plays": 291,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/sutra-subsonic-sunset"
+        }
+      ]
     },
     {
       "id": "cosmic-garden",
       "title": "Cosmic Garden",
       "permalink": "/jimmybrus/cosmic-garden",
       "url": "https://soundcloud.com/jimmybrus/cosmic-garden",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-05-24T05:49:09.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-CglyzyhuInwIgHlj-5egsmg-t200x200.jpg",
       "genre": "Deep House",
       "plays": 242,
-      "comments": 17
+      "comments": 17,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/cosmic-garden"
+        }
+      ]
     },
     {
       "id": "nuclear-pasta",
       "title": "Nuclear Pasta",
       "permalink": "/jimmybrus/nuclear-pasta",
       "url": "https://soundcloud.com/jimmybrus/nuclear-pasta",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-05-06T06:20:26.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-Ntj1Jzz7x3k7b6Ti-movztg-t200x200.jpg",
       "genre": "Deep House",
       "plays": 172,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/nuclear-pasta"
+        }
+      ]
     },
     {
       "id": "fireside",
       "title": "Fireside",
       "permalink": "/jimmybrus/fireside",
       "url": "https://soundcloud.com/jimmybrus/fireside",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-03-23T05:33:03.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-3jaSswc2XeC2wceL-wckPwA-t200x200.jpg",
       "genre": "Electronic",
       "plays": 43,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/fireside"
+        }
+      ]
     },
     {
       "id": "autumn-falls",
       "title": "Autumn Falls",
       "permalink": "/jimmybrus/autumn-falls",
       "url": "https://soundcloud.com/jimmybrus/autumn-falls",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-03-14T07:54:24.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-2lxmsJdi4yLNZaya-F7k0aQ-t200x200.jpg",
       "genre": "Electronic",
       "plays": 42,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/autumn-falls"
+        }
+      ]
     },
     {
       "id": "daylighters",
       "title": "Daylighters",
       "permalink": "/jimmybrus/daylighters",
       "url": "https://soundcloud.com/jimmybrus/daylighters",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-02-20T02:44:58.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-L0wq3JiIhSuQ7yqK-iYyUQg-t200x200.jpg",
       "genre": "Electronic",
       "plays": 55,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/daylighters"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-filthy-lucre-at-the-no-name-saloon",
       "title": "Filthy Lucre",
       "permalink": "/jimmybrus/jimmy-brus-filthy-lucre-at-the-no-name-saloon",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-filthy-lucre-at-the-no-name-saloon",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-01-30T07:08:59.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-j4z4pyy4lNa8W7pk-JJiQ7w-t200x200.jpg",
       "genre": "Electronic",
       "plays": 52,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-filthy-lucre-at-the-no-name-saloon"
+        }
+      ]
     },
     {
       "id": "the-dance",
       "title": "The Dance",
       "permalink": "/jimmybrus/the-dance",
       "url": "https://soundcloud.com/jimmybrus/the-dance",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2023-01-06T08:57:23.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-XCvgvTzhUemwRIzR-VBsbfQ-t200x200.jpg",
       "genre": "Electronic",
       "plays": 53,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/the-dance"
+        }
+      ]
     },
     {
       "id": "fnkdrps-5",
       "title": "FNKDRPS #5",
       "permalink": "/jimmybrus/fnkdrps-5",
       "url": "https://soundcloud.com/jimmybrus/fnkdrps-5",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-12-26T05:19:50.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-2XkNyOVOEn7ggtLd-Eu9qtw-t200x200.jpg",
       "genre": "Electronic",
       "plays": 84,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/fnkdrps-5"
+        }
+      ]
     },
     {
       "id": "daytrippin",
       "title": "Daytrippin'",
       "permalink": "/jimmybrus/daytrippin",
       "url": "https://soundcloud.com/jimmybrus/daytrippin",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-12-13T06:47:17.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-TZnOKQhEiml7cyem-Nv52Pw-t200x200.jpg",
       "genre": "Deep House",
       "plays": 168,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/daytrippin"
+        }
+      ]
     },
     {
       "id": "fnkdrps-4",
       "title": "FNKDRPS #4",
       "permalink": "/jimmybrus/fnkdrps-4",
       "url": "https://soundcloud.com/jimmybrus/fnkdrps-4",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-11-04T05:52:19.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-OfLKHEq36zcWacoP-K1o5lg-t500x500.jpg",
       "genre": "Electronic",
       "plays": 28,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/fnkdrps-4"
+        }
+      ]
     },
     {
       "id": "beyond",
       "title": "Beyond",
       "permalink": "/jimmybrus/beyond",
       "url": "https://soundcloud.com/jimmybrus/beyond",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-10-21T04:42:14.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-qbB7CpntZlw41JDx-eusjzw-t500x500.jpg",
       "genre": "Deep House",
       "plays": 62,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/beyond"
+        }
+      ]
     },
     {
       "id": "tabula-rasa-pres-maniac-love",
       "title": "Maniac Love",
       "permalink": "/jimmybrus/tabula-rasa-pres-maniac-love",
       "url": "https://soundcloud.com/jimmybrus/tabula-rasa-pres-maniac-love",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-10-06T04:43:13.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-XVrxGEH8GZQP1NZW-AxYUNg-t200x200.jpg",
       "genre": "Electronic",
       "plays": 58,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/tabula-rasa-pres-maniac-love"
+        }
+      ]
     },
     {
       "id": "utflykt",
       "title": "Utflykt",
       "permalink": "/jimmybrus/utflykt",
       "url": "https://soundcloud.com/jimmybrus/utflykt",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-09-01T07:32:46.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-8ciTtLVFhBzJZIDu-0cZFGg-t200x200.jpg",
       "genre": "Deep House",
       "plays": 128,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/utflykt"
+        }
+      ]
     },
     {
       "id": "amigos-in-the-booth-w-ben-jimmy-alex-ezra",
       "title": "Amigos In The Booth w/ Ben - Jimmy - Alex - Ezra",
       "permalink": "/jimmybrus/amigos-in-the-booth-w-ben-jimmy-alex-ezra",
       "url": "https://soundcloud.com/jimmybrus/amigos-in-the-booth-w-ben-jimmy-alex-ezra",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-08-22T05:29:28.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-cP1tzbHqYeUD6yVI-HYhKlA-t200x200.jpg",
       "genre": "Deep House",
       "plays": 148,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/amigos-in-the-booth-w-ben-jimmy-alex-ezra"
+        }
+      ]
     },
     {
       "id": "desiderata",
       "title": "Desiderata",
       "permalink": "/jimmybrus/desiderata",
       "url": "https://soundcloud.com/jimmybrus/desiderata",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-04-29T06:21:10.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-LAskN9CLKFso47FO-kHgY9g-t200x200.jpg",
       "genre": "Electronic",
       "plays": 78,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/desiderata"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-fnkdrps-3",
       "title": "FNKDRPS #3",
       "permalink": "/jimmybrus/jimmy-brus-fnkdrps-3",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-fnkdrps-3",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-03-05T07:06:42.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-oWULjdrpslirkmzj-6VesFQ-t200x200.jpg",
       "genre": "Disco",
       "plays": 140,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-fnkdrps-3"
+        }
+      ]
     },
     {
       "id": "fieldhouse",
       "title": "Field House",
       "permalink": "/jimmybrus/fieldhouse",
       "url": "https://soundcloud.com/jimmybrus/fieldhouse",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-02-18T01:08:18.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-JwJwc6PcEmlyEYiO-NMX1NQ-t200x200.jpg",
       "genre": "Deep House",
       "plays": 286,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/fieldhouse"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-out-of-spaceout-of-time",
-      "title": "Out Of SPACE\u2014Out Of TIME",
+      "title": "Out Of SPACE—Out Of TIME",
       "permalink": "/jimmybrus/jimmy-brus-out-of-spaceout-of-time",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-out-of-spaceout-of-time",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2022-01-24T08:32:50.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-DU48Tj88JDKWZwx4-9jEksA-t200x200.jpg",
       "genre": "Deep House",
       "plays": 204,
-      "comments": 3
+      "comments": 3,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-out-of-spaceout-of-time"
+        }
+      ]
     },
     {
       "id": "sutra-sunrise-10am-set-5th-december",
       "title": "Sutra Sunrise",
       "permalink": "/jimmybrus/sutra-sunrise-10am-set-5th-december",
       "url": "https://soundcloud.com/jimmybrus/sutra-sunrise-10am-set-5th-december",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2021-12-14T04:11:40.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-EQYkzDEB7RuXMYl4-VRj1Ow-t200x200.jpg",
       "genre": "Deep House",
       "plays": 94,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/sutra-sunrise-10am-set-5th-december"
+        }
+      ]
     },
     {
       "id": "fnkdrps-2",
       "title": "FNKDRPS #2",
       "permalink": "/jimmybrus/fnkdrps-2",
       "url": "https://soundcloud.com/jimmybrus/fnkdrps-2",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2021-11-20T06:22:00.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-6tyFlTZcQHBdJDuk-tCAHJw-t200x200.jpg",
       "genre": "Groove",
       "plays": 70,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/fnkdrps-2"
+        }
+      ]
     },
     {
       "id": "midnight-maps",
       "title": "Midnight Maps",
       "permalink": "/jimmybrus/midnight-maps",
       "url": "https://soundcloud.com/jimmybrus/midnight-maps",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2021-10-19T05:21:00.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-7bct84PMEn6FKnRw-XPx3sA-t200x200.jpg",
       "genre": "Deep House",
       "plays": 239,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/midnight-maps"
+        }
+      ]
     },
     {
       "id": "zephyrus",
       "title": "Zephyrus",
       "permalink": "/jimmybrus/zephyrus",
       "url": "https://soundcloud.com/jimmybrus/zephyrus",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2021-08-11T05:36:09.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-XCtzWrh5Xal8cLfM-gzpzlQ-t500x500.jpg",
       "genre": "Electronic",
       "plays": 204,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/zephyrus"
+        }
+      ]
     },
     {
       "id": "volunz-1",
       "title": "Volunz-1",
       "permalink": "/jimmybrus/volunz-1",
       "url": "https://soundcloud.com/jimmybrus/volunz-1",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2021-05-05T08:53:20.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-zWD3SulYFf6k6igG-WkRCQg-t500x500.jpg",
       "genre": "Electronic",
       "plays": 525,
-      "comments": 5
+      "comments": 5,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/volunz-1"
+        }
+      ]
     },
     {
       "id": "thrilling-hits-on-bondi-radio-feat-jimmy-brus",
       "title": "THRILLING Hit's on Bondi Radio | Jimmy Brus",
       "permalink": "/jimmybrus/thrilling-hits-on-bondi-radio-feat-jimmy-brus",
       "url": "https://soundcloud.com/jimmybrus/thrilling-hits-on-bondi-radio-feat-jimmy-brus",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2021-04-22T06:15:12.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-1KiorQzvYlTyUIEj-gOPYew-t200x200.jpg",
       "genre": "Electronic",
       "plays": 167,
-      "comments": 6
+      "comments": 6,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/thrilling-hits-on-bondi-radio-feat-jimmy-brus"
+        }
+      ]
     },
     {
       "id": "secret-planet",
       "title": "Secret Plan(et)",
       "permalink": "/jimmybrus/secret-planet",
       "url": "https://soundcloud.com/jimmybrus/secret-planet",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2021-02-09T06:46:29.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-w6PNVyJGYSdTzkXD-0RwAXg-t200x200.jpg",
       "genre": "Deep House",
       "plays": 546,
-      "comments": 3
+      "comments": 3,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/secret-planet"
+        }
+      ]
     },
     {
       "id": "palace-street",
       "title": "Palace Street",
       "permalink": "/jimmybrus/palace-street",
       "url": "https://soundcloud.com/jimmybrus/palace-street",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2020-11-25T03:22:57.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-Q0RSPrY0qLzDbnp1-JGgYbw-t200x200.jpg",
       "genre": "Deep House",
       "plays": 170,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/palace-street"
+        }
+      ]
     },
     {
       "id": "lucida",
       "title": "LUCIDA",
       "permalink": "/jimmybrus/lucida",
       "url": "https://soundcloud.com/jimmybrus/lucida",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2020-10-01T06:15:46.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-J7p0hkA7VsF0qqpc-TEfm8w-t200x200.jpg",
       "genre": "Electronic",
       "plays": 196,
-      "comments": 4
+      "comments": 4,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/lucida"
+        }
+      ]
     },
     {
       "id": "lights-out",
       "title": "Lights Out",
       "permalink": "/jimmybrus/lights-out",
       "url": "https://soundcloud.com/jimmybrus/lights-out",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2020-05-29T02:42:32.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-SPiy7sodZOy3GL6z-zz2K9A-t200x200.jpg",
       "genre": "Electronic",
       "plays": 189,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/lights-out"
+        }
+      ]
     },
     {
       "id": "islands",
       "title": "Islands",
       "permalink": "/jimmybrus/islands",
       "url": "https://soundcloud.com/jimmybrus/islands",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2020-04-02T02:09:20.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-CdViThVyfKbLvnoe-Jldnxg-t200x200.jpg",
       "genre": "Soundtrack",
       "plays": 191,
-      "comments": 4
+      "comments": 4,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/islands"
+        }
+      ]
     },
     {
       "id": "blue-dream",
       "title": "Blue Dream",
       "permalink": "/jimmybrus/blue-dream",
       "url": "https://soundcloud.com/jimmybrus/blue-dream",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2019-12-30T09:12:30.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000659985547-nhfbh2-t200x200.jpg",
       "genre": "Electronic",
       "plays": 233,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/blue-dream"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-clair-de-lune1",
       "title": "Clair de Lune",
       "permalink": "/jimmybrus/jimmy-brus-clair-de-lune1",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-clair-de-lune1",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2019-10-23T08:07:48.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000619071112-zvsl5y-t500x500.jpg",
       "genre": "Electronic",
       "plays": 299,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-clair-de-lune1"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-amor-fati-mix",
       "title": "Amor fati",
       "permalink": "/jimmybrus/jimmy-brus-amor-fati-mix",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-amor-fati-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2019-10-09T07:12:32.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000609758995-gf3vht-t200x200.jpg",
       "genre": "Deep House",
       "plays": 360,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-amor-fati-mix"
+        }
+      ]
     },
     {
       "id": "funkdrops-1",
       "title": "FNKDRPS #1",
       "permalink": "/jimmybrus/funkdrops-1",
       "url": "https://soundcloud.com/jimmybrus/funkdrops-1",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2019-09-05T12:05:53.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000593224086-bboz8y-t200x200.jpg",
       "genre": "House",
       "plays": 289,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/funkdrops-1"
+        }
+      ]
     },
     {
       "id": "natural-ice-cream-australia-promo-mix",
       "title": "NIA",
       "permalink": "/jimmybrus/natural-ice-cream-australia-promo-mix",
       "url": "https://soundcloud.com/jimmybrus/natural-ice-cream-australia-promo-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2019-08-09T07:27:55.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000582667415-7wshxt-t200x200.jpg",
       "genre": "NIA",
       "plays": 122,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/natural-ice-cream-australia-promo-mix"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-small-worlds",
       "title": "Small Worlds (Die Aufgang)",
       "permalink": "/jimmybrus/jimmy-brus-small-worlds",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-small-worlds",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2019-06-18T01:57:45.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000553747482-1v6uiy-t200x200.jpg",
       "genre": "Techno",
       "plays": 201,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-small-worlds"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-sunset-in-a-sea-fog",
       "title": "Sunset In A Sea Fog",
       "permalink": "/jimmybrus/jimmy-brus-sunset-in-a-sea-fog",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-sunset-in-a-sea-fog",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2019-05-01T09:06:52.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000528378285-gt7zuo-t200x200.jpg",
       "genre": "Soundtrack",
       "plays": 156,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-sunset-in-a-sea-fog"
+        }
+      ]
     },
     {
       "id": "sunrise-in-a-sea-fog-mix",
       "title": "Sunrise In A Sea Fog",
       "permalink": "/jimmybrus/sunrise-in-a-sea-fog-mix",
       "url": "https://soundcloud.com/jimmybrus/sunrise-in-a-sea-fog-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2019-03-13T13:06:39.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000503367855-q7f1ap-t200x200.jpg",
       "genre": "Soundtrack",
       "plays": 388,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/sunrise-in-a-sea-fog-mix"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-deep-state-nine-mix",
       "title": "Deep State Mind",
       "permalink": "/jimmybrus/jimmy-brus-deep-state-nine-mix",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-deep-state-nine-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2018-12-23T07:55:44.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000462657138-xs1f4z-t200x200.jpg",
       "genre": "Deep Tech / Melodic",
       "plays": 436,
-      "comments": 4
+      "comments": 4,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-deep-state-nine-mix"
+        }
+      ]
     },
     {
       "id": "underwaves-live-on-bondi-radio-mixed-by-jimmy-brus",
       "title": "UnderWaves on Bondi Radio | Jimmy Brus [14.11.18]",
       "permalink": "/jimmybrus/underwaves-live-on-bondi-radio-mixed-by-jimmy-brus",
       "url": "https://soundcloud.com/jimmybrus/underwaves-live-on-bondi-radio-mixed-by-jimmy-brus",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2018-11-15T05:21:07.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000440166762-22mkdh-t200x200.jpg",
       "genre": "Deep House",
       "plays": 138,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/underwaves-live-on-bondi-radio-mixed-by-jimmy-brus"
+        }
+      ]
     },
     {
       "id": "niche-live-on-vrradio-w-slaughter-mixed-by-dom-andra",
       "title": "Niche on VRradio w/ Slaughter - Mixed By Dom Andra",
       "permalink": "/jimmybrus/niche-live-on-vrradio-w-slaughter-mixed-by-dom-andra",
       "url": "https://soundcloud.com/jimmybrus/niche-live-on-vrradio-w-slaughter-mixed-by-dom-andra",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2018-08-27T05:14:33.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000403405596-hsucpx-t200x200.jpg",
       "genre": "Electronic",
       "plays": 203,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/niche-live-on-vrradio-w-slaughter-mixed-by-dom-andra"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-ex-libris-mix",
       "title": "Ex Libris",
       "permalink": "/jimmybrus/jimmy-brus-ex-libris-mix",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-ex-libris-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2018-08-17T10:15:31.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000390310707-6ay3hv-t200x200.jpg",
       "genre": "Deep House",
       "plays": 649,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-ex-libris-mix"
+        }
+      ]
     },
     {
       "id": "dom-andra-janusfridays-den-sista-sangen",
-      "title": "Dom Andra @ JanusFridays (Den sista s\u00e5ngen)",
+      "title": "Dom Andra @ JanusFridays (Den sista sången)",
       "permalink": "/jimmybrus/dom-andra-janusfridays-den-sista-sangen",
       "url": "https://soundcloud.com/jimmybrus/dom-andra-janusfridays-den-sista-sangen",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2018-08-07T03:04:41.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000385267494-f1ew54-t200x200.jpg",
       "genre": "Deep House",
       "plays": 169,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/dom-andra-janusfridays-den-sista-sangen"
+        }
+      ]
     },
     {
       "id": "frictionmix",
@@ -1062,11 +1584,17 @@
       "artwork": "https://i1.sndcdn.com/artworks-000347602212-j8omhg-t200x200.jpg",
       "genre": "Deep House",
       "plays": 289,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/frictionmix"
+        }
+      ]
     },
     {
       "id": "maelamix",
-      "title": "M\u00c6LA",
+      "title": "MÆLA",
       "permalink": "/jimmybrus/maelamix",
       "url": "https://soundcloud.com/jimmybrus/maelamix",
       "artist": "Jimmy Brus",
@@ -1074,19 +1602,31 @@
       "artwork": "https://i1.sndcdn.com/artworks-ElUCjsOerBOeT0dL-DPEtfQ-t200x200.jpg",
       "genre": "Electronic",
       "plays": 286,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/maelamix"
+        }
+      ]
     },
     {
       "id": "dom-andra-deep-seahorse-podcast-presents-yokobus-nate-su-conspiracy",
       "title": "Dom Andra @ Deep Seahorse Podcast Presents. Yokobus & Nate S.U (Conspiracy)",
       "permalink": "/jimmybrus/dom-andra-deep-seahorse-podcast-presents-yokobus-nate-su-conspiracy",
       "url": "https://soundcloud.com/jimmybrus/dom-andra-deep-seahorse-podcast-presents-yokobus-nate-su-conspiracy",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2018-01-15T09:35:18.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000285412235-vzpfc8-t200x200.jpg",
       "genre": "Deep Seahorse",
       "plays": 224,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/dom-andra-deep-seahorse-podcast-presents-yokobus-nate-su-conspiracy"
+        }
+      ]
     },
     {
       "id": "evtek-7-jimmy-brus",
@@ -1098,451 +1638,954 @@
       "artwork": "https://i1.sndcdn.com/artworks-000244490696-svsz9w-t200x200.jpg",
       "genre": "Deep House",
       "plays": 203,
-      "comments": 4
+      "comments": 4,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/evtek-7-jimmy-brus"
+        }
+      ]
     },
     {
       "id": "sunset-champion-mix",
       "title": "Sunset Champion",
       "permalink": "/jimmybrus/sunset-champion-mix",
       "url": "https://soundcloud.com/jimmybrus/sunset-champion-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2017-03-07T01:55:42.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000587607539-qo2jdt-t200x200.jpg",
       "genre": "Deep House",
       "plays": 251,
-      "comments": 6
+      "comments": 6,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/sunset-champion-mix"
+        }
+      ]
     },
     {
       "id": "fire-up-the-jet-baby-were-going-to-el-paso-mini-mix",
       "title": "Fire up the jet baby, we're going to El Paso!!",
       "permalink": "/jimmybrus/fire-up-the-jet-baby-were-going-to-el-paso-mini-mix",
       "url": "https://soundcloud.com/jimmybrus/fire-up-the-jet-baby-were-going-to-el-paso-mini-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2017-01-24T07:30:33.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000204404815-ekxiod-t200x200.jpg",
       "genre": "House",
       "plays": 198,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/fire-up-the-jet-baby-were-going-to-el-paso-mini-mix"
+        }
+      ]
     },
     {
       "id": "isolamix",
       "title": "I s o l a",
       "permalink": "/jimmybrus/isolamix",
       "url": "https://soundcloud.com/jimmybrus/isolamix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2016-06-20T08:53:11.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000348832854-rvb4hk-t200x200.jpg",
       "genre": "Electronic",
       "plays": 141,
-      "comments": 6
+      "comments": 6,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/isolamix"
+        }
+      ]
     },
     {
       "id": "bondi-radio-ezra-amigos-10516-jimmy-brus",
       "title": "Bondi Radio - Ezra & Amigos - 10:5:16 - Jimmy Brus - A Course of Winter Mix",
       "permalink": "/jimmybrus/bondi-radio-ezra-amigos-10516-jimmy-brus",
       "url": "https://soundcloud.com/jimmybrus/bondi-radio-ezra-amigos-10516-jimmy-brus",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2016-05-11T13:55:26.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000162605952-wcqat0-t500x500.jpg",
       "genre": "Electronic",
       "plays": 107,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/bondi-radio-ezra-amigos-10516-jimmy-brus"
+        }
+      ]
     },
     {
       "id": "deep-house-australia-5416-jimmy-brus-winelight-mix",
       "title": "Bondi Beach Radio - Deep House Australia - 5:4:16 - Jimmy Brus - Winelight Mix",
       "permalink": "/jimmybrus/deep-house-australia-5416-jimmy-brus-winelight-mix",
       "url": "https://soundcloud.com/jimmybrus/deep-house-australia-5416-jimmy-brus-winelight-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2016-04-08T07:42:41.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000157091781-4wnx23-t200x200.jpg",
       "genre": "Electronic",
       "plays": 252,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/deep-house-australia-5416-jimmy-brus-winelight-mix"
+        }
+      ]
     },
     {
       "id": "the-lower-third-mix",
       "title": "Lower Third",
       "permalink": "/jimmybrus/the-lower-third-mix",
       "url": "https://soundcloud.com/jimmybrus/the-lower-third-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2016-01-03T07:37:44.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000141695301-qtjjib-t500x500.jpg",
       "genre": "House",
       "plays": 170,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/the-lower-third-mix"
+        }
+      ]
     },
     {
       "id": "departure",
       "title": "Departure",
       "permalink": "/jimmybrus/departure",
       "url": "https://soundcloud.com/jimmybrus/departure",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2015-11-08T03:04:51.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-GOGniyAbDrLnhXpy-rUrwMA-t200x200.jpg",
       "genre": "Deep",
       "plays": 119,
-      "comments": 5
+      "comments": 5,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/departure"
+        }
+      ]
     },
     {
       "id": "bondi-radio-ezra-amigos-jimmy-brus-mix",
       "title": "Bondi Radio - Ezra & Amigos - Jimmy Brus Mix - 13/01/2015",
       "permalink": "/jimmybrus/bondi-radio-ezra-amigos-jimmy-brus-mix",
       "url": "https://soundcloud.com/jimmybrus/bondi-radio-ezra-amigos-jimmy-brus-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2015-01-20T07:01:36.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000103957392-qtrida-t200x200.jpg",
       "genre": "House Music",
       "plays": 206,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/bondi-radio-ezra-amigos-jimmy-brus-mix"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-pull-the-stops-mixtape",
       "title": "Pull The Stops",
       "permalink": "/jimmybrus/jimmy-brus-pull-the-stops-mixtape",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-pull-the-stops-mixtape",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2014-12-31T01:09:28.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000101808796-86y4tl-t200x200.jpg",
       "genre": "TechSlideElectric",
       "plays": 153,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-pull-the-stops-mixtape"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-coffee-cigarettes-mixtape-1",
       "title": "Coffee & Cigarettes 1",
       "permalink": "/jimmybrus/jimmy-brus-coffee-cigarettes-mixtape-1",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-coffee-cigarettes-mixtape-1",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2014-11-10T08:14:00.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000096682658-9lx4ev-t200x200.jpg",
       "genre": "House",
       "plays": 122,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-coffee-cigarettes-mixtape-1"
+        }
+      ]
     },
     {
       "id": "coffee-cigarettes-mixtape-2",
       "title": "Coffee & Cigarettes 2",
       "permalink": "/jimmybrus/coffee-cigarettes-mixtape-2",
       "url": "https://soundcloud.com/jimmybrus/coffee-cigarettes-mixtape-2",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2014-11-10T04:53:45.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000096673216-9tp7px-t200x200.jpg",
       "genre": "Deep Tech",
       "plays": 112,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/coffee-cigarettes-mixtape-2"
+        }
+      ]
     },
     {
       "id": "pressrelease-mix",
       "title": "Press/Release",
       "permalink": "/jimmybrus/pressrelease-mix",
       "url": "https://soundcloud.com/jimmybrus/pressrelease-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2014-07-01T02:55:05.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000083904521-qv7v5g-t200x200.jpg",
       "genre": "Chillout",
       "plays": 243,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/pressrelease-mix"
+        }
+      ]
     },
     {
       "id": "let-the-fire-burn-mix",
       "title": "Let The Fire Burn",
       "permalink": "/jimmybrus/let-the-fire-burn-mix",
       "url": "https://soundcloud.com/jimmybrus/let-the-fire-burn-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2014-04-11T05:26:21.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000076213530-ypj4s1-t200x200.jpg",
       "genre": "Deep/Tech",
       "plays": 108,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/let-the-fire-burn-mix"
+        }
+      ]
     },
     {
       "id": "sash-abercrombie-closing-mix",
       "title": "Sash @ Abercrombie Closing Mix",
       "permalink": "/jimmybrus/sash-abercrombie-closing-mix",
       "url": "https://soundcloud.com/jimmybrus/sash-abercrombie-closing-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2014-01-19T03:48:58.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000068373465-qyue6z-t200x200.jpg",
       "genre": "House",
       "plays": 437,
-      "comments": 5
+      "comments": 5,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/sash-abercrombie-closing-mix"
+        }
+      ]
     },
     {
       "id": "vision-1-promo-mix",
       "title": "Vision #1",
       "permalink": "/jimmybrus/vision-1-promo-mix",
       "url": "https://soundcloud.com/jimmybrus/vision-1-promo-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2013-11-19T04:46:54.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000063138993-0jnrme-t200x200.jpg",
       "genre": "Blues",
       "plays": 117,
-      "comments": 8
+      "comments": 8,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/vision-1-promo-mix"
+        }
+      ]
     },
     {
       "id": "island-rumours-mix",
       "title": "Island Rumours",
       "permalink": "/jimmybrus/island-rumours-mix",
       "url": "https://soundcloud.com/jimmybrus/island-rumours-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2013-09-13T03:23:36.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000057649099-tms8en-t200x200.jpg",
       "genre": "Valhalla Swing",
       "plays": 282,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/island-rumours-mix"
+        }
+      ]
     },
     {
       "id": "hustler-mix",
       "title": "Hustler",
       "permalink": "/jimmybrus/hustler-mix",
       "url": "https://soundcloud.com/jimmybrus/hustler-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2013-05-26T10:08:51.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000048992743-a9qejr-t500x500.jpg",
       "genre": "Deep Space Funk",
       "plays": 571,
-      "comments": 4
+      "comments": 4,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/hustler-mix"
+        }
+      ]
     },
     {
       "id": "word-mix",
       "title": "Word!",
       "permalink": "/jimmybrus/word-mix",
       "url": "https://soundcloud.com/jimmybrus/word-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2012-12-07T05:21:17.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000035680535-wkrt6y-t200x200.jpg",
       "genre": "Le Lotus Bleu",
       "plays": 185,
-      "comments": 5
+      "comments": 5,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/word-mix"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-space-hookers-mix",
       "title": "Space Lookers",
       "permalink": "/jimmybrus/jimmy-brus-space-hookers-mix",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-space-hookers-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2012-11-12T01:21:41.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-zSsTqqLwMqXJ4Z0H-AqfUYQ-t200x200.jpg",
       "genre": "Deep House",
       "plays": 56,
-      "comments": 3
+      "comments": 3,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-space-hookers-mix"
+        },
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/space-hookers/",
+          "key": "/jimmybrs/space-hookers/"
+        }
+      ],
+      "aliases": [
+        "Space Hookers"
+      ],
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/space-hookers/",
+      "mixcloudKey": "/jimmybrs/space-hookers/"
+    },
+    {
+      "id": "mc-pieces-mix",
+      "title": "Pieces Mix",
+      "permalink": "/jimmybrs/pieces-mix/",
+      "url": "https://www.mixcloud.com/jimmybrs/pieces-mix/",
+      "artist": "Jimmy Brüs",
+      "postedAt": "2012-10-15T08:28:07.000Z",
+      "artwork": "https://thumbnailer.mixcloud.com/unsafe/320x320/extaudio/e/f/1/3/8c9e-6327-452d-9eb5-69911e51dc9a.jpg",
+      "genre": "Music",
+      "plays": 53,
+      "comments": 0,
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/pieces-mix/",
+      "mixcloudKey": "/jimmybrs/pieces-mix/",
+      "sources": [
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/pieces-mix/",
+          "key": "/jimmybrs/pieces-mix/"
+        }
+      ]
     },
     {
       "id": "oscillate-mix",
       "title": "Oscillate @ Burdekin Mix (The Sentimental Bloke)",
       "permalink": "/jimmybrus/oscillate-mix",
       "url": "https://soundcloud.com/jimmybrus/oscillate-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2012-07-09T02:45:43.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000026344649-bkiwlo-t200x200.jpg",
       "genre": "Deep Tech",
       "plays": 399,
-      "comments": 17
+      "comments": 17,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/oscillate-mix"
+        }
+      ]
     },
     {
       "id": "vinternoll",
       "title": "t h r e e s i x t y Warehouse Party",
       "permalink": "/jimmybrus/vinternoll",
       "url": "https://soundcloud.com/jimmybrus/vinternoll",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2012-06-07T06:38:57.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000025226965-ynl7ng-t200x200.jpg",
       "genre": "Icehouse",
       "plays": 248,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/vinternoll"
+        }
+      ]
     },
     {
       "id": "thndrfnk",
       "title": "THNDRFNK Mix",
       "permalink": "/jimmybrus/thndrfnk",
       "url": "https://soundcloud.com/jimmybrus/thndrfnk",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2012-03-30T04:53:52.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000020774440-nhjbxf-t200x200.jpg",
       "genre": "THNDRFNK",
       "plays": 101,
-      "comments": 8
+      "comments": 8,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/thndrfnk"
+        }
+      ]
     },
     {
       "id": "listenprecious",
       "title": "Listen Precious Mix",
       "permalink": "/jimmybrus/listenprecious",
       "url": "https://soundcloud.com/jimmybrus/listenprecious",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2012-03-04T03:44:52.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000019369281-327l70-t200x200.jpg",
       "genre": "Deephousemusic",
       "plays": 105,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/listenprecious"
+        }
+      ]
+    },
+    {
+      "id": "mc-harmonix",
+      "title": "Harmonix",
+      "permalink": "/jimmybrs/harmonix/",
+      "url": "https://www.mixcloud.com/jimmybrs/harmonix/",
+      "artist": "Jimmy Brüs",
+      "postedAt": "2012-02-28T08:50:28.000Z",
+      "artwork": "https://thumbnailer.mixcloud.com/unsafe/320x320/extaudio/3/6/f/4/f566-8ed5-40c5-bab5-0b17f305a0f3.jpg",
+      "genre": "Deep Tech House",
+      "plays": 21,
+      "comments": 0,
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/harmonix/",
+      "mixcloudKey": "/jimmybrs/harmonix/",
+      "sources": [
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/harmonix/",
+          "key": "/jimmybrs/harmonix/"
+        }
+      ]
     },
     {
       "id": "noon",
       "title": "No/oN",
       "permalink": "/jimmybrus/noon",
       "url": "https://soundcloud.com/jimmybrus/noon",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2012-02-07T20:30:01.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000017995056-ilizqj-t200x200.jpg",
       "genre": "Heavy",
       "plays": 207,
-      "comments": 8
+      "comments": 8,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/noon"
+        }
+      ]
     },
     {
       "id": "noshameinspace",
       "title": "No Shame In Space",
       "permalink": "/jimmybrus/noshameinspace",
       "url": "https://soundcloud.com/jimmybrus/noshameinspace",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2012-01-21T15:20:56.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000017108669-hzxe91-t200x200.jpg",
       "genre": "Roguetronica",
       "plays": 361,
-      "comments": 3
+      "comments": 3,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/noshameinspace"
+        }
+      ]
     },
     {
       "id": "joydivided",
       "title": "Joy Divided (High Fidelity Crisis Pt.2)",
       "permalink": "/jimmybrus/joydivided",
       "url": "https://soundcloud.com/jimmybrus/joydivided",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2012-01-05T00:32:46.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000016289209-tdlq04-t200x200.jpg",
       "genre": "Chill 'THFCK' Out",
       "plays": 277,
-      "comments": 4
+      "comments": 4,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/joydivided"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-slow-moves-mini-mix",
       "title": "Slow Moves (High Fidelity Crisis Pt.1)",
       "permalink": "/jimmybrus/jimmy-brus-slow-moves-mini-mix",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-slow-moves-mini-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-12-28T06:09:33.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000016042543-bzpvec-t200x200.jpg",
       "genre": "Post Xmas Residual",
       "plays": 348,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-slow-moves-mini-mix"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-black-copy",
       "title": "Black Copy",
       "permalink": "/jimmybrus/jimmy-brus-black-copy",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-black-copy",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-11-29T13:41:34.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000014789282-5cyuub-t200x200.jpg",
       "genre": "Tech Cinematique",
       "plays": 508,
-      "comments": 12
+      "comments": 12,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-black-copy"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-moon-kil-sun-mix",
       "title": "Moon Kil Sun",
       "permalink": "/jimmybrus/jimmy-brus-moon-kil-sun-mix",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-moon-kil-sun-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-10-12T19:02:14.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000012659695-y527jb-t200x200.jpg",
       "genre": "Winelite tech",
       "plays": 376,
-      "comments": 2
+      "comments": 2,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-moon-kil-sun-mix"
+        }
+      ]
     },
     {
       "id": "therapture",
       "title": "Jimmy Brus & Gemma Van D - Present... The Rapture",
       "permalink": "/jimmybrus/therapture",
       "url": "https://soundcloud.com/jimmybrus/therapture",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-09-28T14:37:31.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000012108759-ng12ez-t200x200.jpg",
       "genre": "Duo Tones",
       "plays": 209,
-      "comments": 4
+      "comments": 4,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/therapture"
+        }
+      ]
     },
     {
       "id": "schadenfreudemix",
       "title": "Schadenfreude (White Pony)",
       "permalink": "/jimmybrus/schadenfreudemix",
       "url": "https://soundcloud.com/jimmybrus/schadenfreudemix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-08-29T16:41:30.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000010938746-m5pxap-t200x200.jpg",
       "genre": "Backyard Blues",
       "plays": 451,
-      "comments": 5
+      "comments": 5,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/schadenfreudemix"
+        }
+      ]
     },
     {
       "id": "fullmoonferver",
       "title": "Full Moon Ferver",
       "permalink": "/jimmybrus/fullmoonferver",
       "url": "https://soundcloud.com/jimmybrus/fullmoonferver",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-07-20T13:21:32.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000009618589-vozpnn-t200x200.jpg",
       "genre": "Bungalow Techno",
       "plays": 211,
-      "comments": 0
+      "comments": 0,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/fullmoonferver"
+        }
+      ]
     },
     {
       "id": "jimmy-brus-woolves",
       "title": "Woolves",
       "permalink": "/jimmybrus/jimmy-brus-woolves",
       "url": "https://soundcloud.com/jimmybrus/jimmy-brus-woolves",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-06-27T05:28:07.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000008656457-e59cc6-t200x200.jpg",
       "genre": "Switchhouse",
       "plays": 231,
-      "comments": 6
+      "comments": 6,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jimmy-brus-woolves"
+        }
+      ]
+    },
+    {
+      "id": "mc-carry-atlas",
+      "title": "Carry Atlas",
+      "permalink": "/jimmybrs/carry-atlas/",
+      "url": "https://www.mixcloud.com/jimmybrs/carry-atlas/",
+      "artist": "Jimmy Brüs",
+      "postedAt": "2011-06-02T05:26:27.000Z",
+      "artwork": "https://thumbnailer.mixcloud.com/unsafe/320x320/profile/f/8/b/5/91c0-525a-4feb-94cf-0c1c81b0069e.jpg",
+      "genre": "Rocktronica",
+      "plays": 27,
+      "comments": 0,
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/carry-atlas/",
+      "mixcloudKey": "/jimmybrs/carry-atlas/",
+      "sources": [
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/carry-atlas/",
+          "key": "/jimmybrs/carry-atlas/"
+        }
+      ]
+    },
+    {
+      "id": "mc-tornado-horse",
+      "title": "Tornado Horse",
+      "permalink": "/jimmybrs/tornado-horse/",
+      "url": "https://www.mixcloud.com/jimmybrs/tornado-horse/",
+      "artist": "Jimmy Brüs",
+      "postedAt": "2011-06-02T05:05:07.000Z",
+      "artwork": "https://thumbnailer.mixcloud.com/unsafe/320x320/extaudio/b/d/c/e/8c56-3fae-4573-9999-243943edf264.jpg",
+      "genre": "Techno",
+      "plays": 21,
+      "comments": 0,
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/tornado-horse/",
+      "mixcloudKey": "/jimmybrs/tornado-horse/",
+      "sources": [
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/tornado-horse/",
+          "key": "/jimmybrs/tornado-horse/"
+        }
+      ]
+    },
+    {
+      "id": "mc-horsey-schmorsey-son-of-tornado",
+      "title": "Horsey Schmorsey, Son Of Tornado",
+      "permalink": "/jimmybrs/horsey-schmorsey-son-of-tornado/",
+      "url": "https://www.mixcloud.com/jimmybrs/horsey-schmorsey-son-of-tornado/",
+      "artist": "Jimmy Brüs",
+      "postedAt": "2011-06-02T05:04:16.000Z",
+      "artwork": "https://thumbnailer.mixcloud.com/unsafe/320x320/extaudio/d/8/3/6/5b7d-2a2e-4e62-87ed-f3777243cee4.jpg",
+      "genre": "Techno",
+      "plays": 9,
+      "comments": 0,
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/horsey-schmorsey-son-of-tornado/",
+      "mixcloudKey": "/jimmybrs/horsey-schmorsey-son-of-tornado/",
+      "sources": [
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/horsey-schmorsey-son-of-tornado/",
+          "key": "/jimmybrs/horsey-schmorsey-son-of-tornado/"
+        }
+      ]
+    },
+    {
+      "id": "mc-the-mansion-project",
+      "title": "The Mansion Project",
+      "permalink": "/jimmybrs/the-mansion-project/",
+      "url": "https://www.mixcloud.com/jimmybrs/the-mansion-project/",
+      "artist": "Jimmy Brüs",
+      "postedAt": "2011-06-02T04:37:24.000Z",
+      "artwork": "https://thumbnailer.mixcloud.com/unsafe/320x320/extaudio/c/5/8/3/9619-d31c-442b-bab4-87ad0bbbfc00.jpg",
+      "genre": "Nu Disco Indie Dance",
+      "plays": 34,
+      "comments": 0,
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/the-mansion-project/",
+      "mixcloudKey": "/jimmybrs/the-mansion-project/",
+      "sources": [
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/the-mansion-project/",
+          "key": "/jimmybrs/the-mansion-project/"
+        }
+      ]
+    },
+    {
+      "id": "mc-cabin-fever",
+      "title": "Cabin FEVER!",
+      "permalink": "/jimmybrs/cabin-fever/",
+      "url": "https://www.mixcloud.com/jimmybrs/cabin-fever/",
+      "artist": "Jimmy Brüs",
+      "postedAt": "2011-06-01T09:13:04.000Z",
+      "artwork": "https://thumbnailer.mixcloud.com/unsafe/320x320/extaudio/c/e/6/0/1d36-523c-498a-9b17-17c31f900209.jpg",
+      "genre": "Minimal techno",
+      "plays": 18,
+      "comments": 0,
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/cabin-fever/",
+      "mixcloudKey": "/jimmybrs/cabin-fever/",
+      "sources": [
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/cabin-fever/",
+          "key": "/jimmybrs/cabin-fever/"
+        }
+      ]
+    },
+    {
+      "id": "mc-monolith-from-mars",
+      "title": "Monolith From Mars",
+      "permalink": "/jimmybrs/monolith-from-mars/",
+      "url": "https://www.mixcloud.com/jimmybrs/monolith-from-mars/",
+      "artist": "Jimmy Brüs",
+      "postedAt": "2011-06-01T08:35:53.000Z",
+      "artwork": "https://thumbnailer.mixcloud.com/unsafe/320x320/extaudio/5/4/7/f/ca32-2360-4a9d-91f4-d2fd2bad3d96.jpg",
+      "genre": "Deep Tech House",
+      "plays": 8,
+      "comments": 0,
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/monolith-from-mars/",
+      "mixcloudKey": "/jimmybrs/monolith-from-mars/",
+      "sources": [
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/monolith-from-mars/",
+          "key": "/jimmybrs/monolith-from-mars/"
+        }
+      ]
+    },
+    {
+      "id": "mc-the-stately-blackwaller",
+      "title": "The Stately Blackwaller",
+      "permalink": "/jimmybrs/the-stately-blackwaller/",
+      "url": "https://www.mixcloud.com/jimmybrs/the-stately-blackwaller/",
+      "artist": "Jimmy Brüs",
+      "postedAt": "2011-06-01T07:57:13.000Z",
+      "artwork": "https://thumbnailer.mixcloud.com/unsafe/320x320/extaudio/0/7/d/e/d844-c4f3-4a8e-85be-87ec46af38c0.jpg",
+      "genre": "Deep Tech House",
+      "plays": 17,
+      "comments": 0,
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/the-stately-blackwaller/",
+      "mixcloudKey": "/jimmybrs/the-stately-blackwaller/",
+      "sources": [
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/the-stately-blackwaller/",
+          "key": "/jimmybrs/the-stately-blackwaller/"
+        }
+      ]
     },
     {
       "id": "vertiginity-mix",
       "title": "Vertigy",
       "permalink": "/jimmybrus/vertiginity-mix",
       "url": "https://soundcloud.com/jimmybrus/vertiginity-mix",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-05-26T08:22:37.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000007650262-wvbs66-t200x200.jpg",
       "genre": "Funk Luggage",
       "plays": 190,
-      "comments": 7
+      "comments": 7,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/vertiginity-mix"
+        },
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/vertiginity/",
+          "key": "/jimmybrs/vertiginity/"
+        }
+      ],
+      "aliases": [
+        "Vertiginity"
+      ],
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/vertiginity/",
+      "mixcloudKey": "/jimmybrs/vertiginity/"
     },
     {
       "id": "pinkfission",
       "title": "Weird Fissures",
       "permalink": "/jimmybrus/pinkfission",
       "url": "https://soundcloud.com/jimmybrus/pinkfission",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-05-07T04:27:50.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000007077842-zqzp8k-t200x200.jpg",
       "genre": "House Vs. Techno in an intimate setting.",
       "plays": 185,
-      "comments": 6
+      "comments": 6,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/pinkfission"
+        },
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/weird-fissures/",
+          "key": "/jimmybrs/weird-fissures/"
+        }
+      ],
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/weird-fissures/",
+      "mixcloudKey": "/jimmybrs/weird-fissures/"
     },
     {
       "id": "jaccuse",
       "title": "J'accuse",
       "permalink": "/jimmybrus/jaccuse",
       "url": "https://soundcloud.com/jimmybrus/jaccuse",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-04-14T11:16:19.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000006377852-pqxoei-t200x200.jpg",
       "genre": "Deep Electric Slide",
       "plays": 588,
-      "comments": 1
+      "comments": 1,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/jaccuse"
+        },
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/jaccuse/",
+          "key": "/jimmybrs/jaccuse/"
+        }
+      ],
+      "aliases": [
+        "J'ACCUSE"
+      ],
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/jaccuse/",
+      "mixcloudKey": "/jimmybrs/jaccuse/"
     },
     {
       "id": "redonruby",
       "title": "Red On Ruby (Lynchesque)",
       "permalink": "/jimmybrus/redonruby",
       "url": "https://soundcloud.com/jimmybrus/redonruby",
-      "artist": "Jimmy Br\u00fbs",
+      "artist": "Jimmy Brûs",
       "postedAt": "2011-02-15T03:43:23.000Z",
       "artwork": "https://i1.sndcdn.com/artworks-000005006845-auq54x-t200x200.jpg",
       "genre": "Sophisticated Dancefloor Treatment",
       "plays": 270,
-      "comments": 3
+      "comments": 3,
+      "sources": [
+        {
+          "platform": "soundcloud",
+          "url": "https://soundcloud.com/jimmybrus/redonruby"
+        },
+        {
+          "platform": "mixcloud",
+          "url": "https://www.mixcloud.com/jimmybrs/red-on-ruby-lynchesque/",
+          "key": "/jimmybrs/red-on-ruby-lynchesque/"
+        }
+      ],
+      "mixcloudUrl": "https://www.mixcloud.com/jimmybrs/red-on-ruby-lynchesque/",
+      "mixcloudKey": "/jimmybrs/red-on-ruby-lynchesque/"
+    }
+  ],
+  "sources": {
+    "soundcloud": "https://soundcloud.com/jimmybrus/tracks",
+    "mixcloud": "https://www.mixcloud.com/jimmybrs/"
+  },
+  "mixcloudMergedAt": "2026-12-19T09:44:56.665Z",
+  "duplicates": [
+    {
+      "id": "jimmy-brus-space-hookers-mix",
+      "title": "Space Lookers",
+      "soundcloud": "https://soundcloud.com/jimmybrus/jimmy-brus-space-hookers-mix",
+      "mixcloud": "https://www.mixcloud.com/jimmybrs/space-hookers/",
+      "mixcloudTitle": "Space Hookers"
+    },
+    {
+      "id": "vertiginity-mix",
+      "title": "Vertigy",
+      "soundcloud": "https://soundcloud.com/jimmybrus/vertiginity-mix",
+      "mixcloud": "https://www.mixcloud.com/jimmybrs/vertiginity/",
+      "mixcloudTitle": "Vertiginity"
+    },
+    {
+      "id": "pinkfission",
+      "title": "Weird Fissures",
+      "soundcloud": "https://soundcloud.com/jimmybrus/pinkfission",
+      "mixcloud": "https://www.mixcloud.com/jimmybrs/weird-fissures/",
+      "mixcloudTitle": "Weird Fissures"
+    },
+    {
+      "id": "jaccuse",
+      "title": "J'accuse",
+      "soundcloud": "https://soundcloud.com/jimmybrus/jaccuse",
+      "mixcloud": "https://www.mixcloud.com/jimmybrs/jaccuse/",
+      "mixcloudTitle": "J'ACCUSE"
+    },
+    {
+      "id": "redonruby",
+      "title": "Red On Ruby (Lynchesque)",
+      "soundcloud": "https://soundcloud.com/jimmybrus/redonruby",
+      "mixcloud": "https://www.mixcloud.com/jimmybrs/red-on-ruby-lynchesque/",
+      "mixcloudTitle": "Red On Ruby (Lynchesque)"
     }
   ]
 }

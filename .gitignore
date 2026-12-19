@@ -1,6 +1,7 @@
 node_modules
-assets
-public
+/assets/
+__pycache__/
+*.py[cod]
 .DS_Store
 *.local
 .impeccable

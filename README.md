@@ -1,16 +1,17 @@
 # Mix of Life
 
-Interactive timeline of [Jimmy Brûs](https://soundcloud.com/jimmybrus) mixes, linked to world events around each release date.
+Interactive timeline of [Jimmy Brûs](https://soundcloud.com/jimmybrus) mixes on SoundCloud and [Mixcloud](https://www.mixcloud.com/jimmybrs/), linked to world events around each release date.
 
 ## Open it
 
-The built app is a single static file. No server needed:
+The catalogue now lives in JSON beside the app, so the built site is a folder rather than one HTML file. Serve that folder:
 
 ```bash
-open dist/index.html
+npm run build
+npm run preview
 ```
 
-Or double-click `dist/index.html`. Artwork and the SoundCloud player still load from the network.
+Or open `dist/` with any static server. Artwork and the players still load from the network.
 
 To rebuild after a data or code change:
 
@@ -23,7 +24,8 @@ npm run build
 
 ```bash
 npm install
-npm run scrape   # optional refresh; uses a local Chromium window, not the SoundCloud API
+npm run scrape     # optional SoundCloud refresh; uses a local Chromium window, not the SoundCloud API
+npm run mixcloud   # merge Mixcloud cloudcasts; same mix on both sites keeps two links
 npm run dev
 ```
 
@@ -31,9 +33,16 @@ Open http://127.0.0.1:5173
 
 ## What you get
 
-- Every public track on the SoundCloud profile, with posted date and artwork
+- Every public track on the SoundCloud profile, plus Mixcloud cloudcasts, with posted date and artwork
+- Duplicate uploads of the same mix stay one mark and keep both SoundCloud and Mixcloud links
 - A zoomable timeline: years when zoomed out, months as you zoom, days around nearby events
 - Network links from each mix to events in the same stretch of time
+- Search that jumps to a mix or event even when it is off the current view
+- Separate filters for place and kind, so Australia and plagues can be chosen together
+- Sky and astronomy marks for eclipses, comets, quasars, black holes, and other discoveries
+- Quiet stretches of years, decades, or millennia are compressed, with Earlier and Later skipping to the next mix or event
 - Click a mix to play it, or click an event to see which mixes landed nearby
 
-`npm run scrape` opens the tracks page, scrolls until the list finishes loading, and rewrites `src/data/mixes.json`.
+The archive is plain JSON in `public/data/`. At a few hundred events that is smaller and faster than a SQLite or WASM database: the browser keeps the list in memory, and the timeline only draws events that are on screen and, when zoomed far out, the heavier marks.
+
+`npm run scrape` opens the tracks page, scrolls until the list finishes loading, then merges Mixcloud. `npm run mixcloud` refreshes just the Mixcloud merge in `src/data/mixes.json`.
