@@ -1,0 +1,45 @@
+{
+  "profile": {
+    "id": "example-dj",
+    "name": "Example DJ",
+    "location": "Melbourne, Australia",
+    "title": "Mix of Life",
+    "lede": "Example DJ sets and notes, set against the weeks they came out.",
+    "youtube": "https://www.youtube.com/@exampledj",
+    "website": "https://example.test/example-dj"
+  },
+  "mixes": {
+    "source": "https://example.test/example-dj",
+    "scrapedAt": "2026-01-01T00:00:00.000Z",
+    "method": "hand-written-json",
+    "artist": {
+      "name": "Example DJ",
+      "location": "Melbourne, Australia",
+      "profile": "https://www.youtube.com/@exampledj"
+    },
+    "tracks": [
+      {
+        "id": "night-drive",
+        "title": "Night Drive",
+        "permalink": "/night-drive",
+        "url": "https://www.youtube.com/watch?v=dQw4w9wgGcQ",
+        "artist": "Example DJ",
+        "postedAt": "2024-06-01T10:00:00.000Z",
+        "artwork": "",
+        "genre": "DJ set",
+        "plays": 0,
+        "comments": 0,
+        "sources": [
+          {
+            "platform": "youtube",
+            "url": "https://www.youtube.com/watch?v=dQw4w9wgGcQ"
+          },
+          {
+            "platform": "blog",
+            "url": "https://example.test/example-dj/night-drive"
+          }
+        ]
+      }
+    ]
+  }
+}

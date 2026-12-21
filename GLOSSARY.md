@@ -1,15 +1,23 @@
 # Mix of Life
 
-A listening map of Jimmy Brûs mixes set against dated events on one timeline.
+A listening map of one person's published work, set against dated events on one timeline. Jimmy Brûs is the current catalogue.
 
 ## Language
 
+**Person**:
+The artist whose published work the timeline is built around.
+_Avoid_: User, customer, artist profile
+
+**Profile**:
+The **Person**'s public name, page copy, and source addresses used to collect their catalogue.
+_Avoid_: Config, account
+
 **Mix**:
-A DJ set by Jimmy Brûs, posted on SoundCloud, Mixcloud, or both.
+A published work by the **Person**, such as a DJ set, video, performance, or post.
 _Avoid_: Track, upload, cloudcast
 
 **Source**:
-One platform listing of a **Mix**, with the URL used to play or open it.
+One public listing of a **Mix**, with the URL used to play, watch, or open it.
 _Avoid_: Link, player
 
 **Event**:

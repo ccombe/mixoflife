@@ -359,6 +359,10 @@ body {
   height: 120px;
 }
 
+.detail iframe.youtube {
+  height: 220px;
+}
+
 .detail ul {
   padding-left: 1.1rem;
 }

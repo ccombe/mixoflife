@@ -1,0 +1,9 @@
+{
+  "id": "example-dj",
+  "name": "Example DJ",
+  "location": "Melbourne, Australia",
+  "title": "Mix of Life",
+  "lede": "Example DJ sets and notes, set against the weeks they came out.",
+  "youtube": "https://www.youtube.com/@exampledj",
+  "website": "https://example.test/example-dj"
+}
