@@ -17,11 +17,15 @@ export function youtubeId(url: string): string | undefined {
   return undefined;
 }
 
+export function platformLabel(platform: string): string {
+  if (platform === "soundcloud") return "SoundCloud";
+  if (platform === "mixcloud") return "Mixcloud";
+  if (platform === "youtube") return "YouTube";
+  return platform;
+}
+
 export function sourceLabel(platform: string): string {
-  if (platform === "soundcloud") return "Open on SoundCloud";
-  if (platform === "mixcloud") return "Open on Mixcloud";
-  if (platform === "youtube") return "Open on YouTube";
-  return `Open on ${platform}`;
+  return `Open on ${platformLabel(platform)}`;
 }
 
 export function playerMarkup(

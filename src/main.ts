@@ -21,7 +21,7 @@ import {
   type TimelineScale,
 } from "./time.ts";
 import { parseEventArchive, parseMixArchive, parseYearArchive } from "./archive.ts";
-import { playerMarkup, sourceLabel } from "./player.ts";
+import { platformLabel, playerMarkup, sourceLabel } from "./player.ts";
 import { catalogueMatchesProfile, parseProfile, type Profile } from "./profile.ts";
 import type {
   Link,
@@ -605,9 +605,9 @@ function select(id: string | null) {
       <h2>${escapeHtml(mix.title)}</h2>
       <p class="meta">${escapeHtml(mix.artist)} · ${formatWhen(yearFromIso(mix.postedAt), mix.postedAt)} · ${escapeHtml(mix.genre || "Mix")}${
         sources.length > 1
-          ? ` · on ${sources.map((source) => source.platform).join(" and ")}`
+          ? ` · on ${sources.map((source) => platformLabel(source.platform)).join(" and ")}`
           : sources[0] && sources[0].platform !== "soundcloud"
-            ? ` · ${sources[0].platform}`
+            ? ` · ${platformLabel(sources[0].platform)}`
             : ""
       }</p>
       ${players}
