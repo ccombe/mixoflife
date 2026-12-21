@@ -5,13 +5,35 @@
  * the archive. No SoundCloud API key.
  */
 import { chromium } from "playwright";
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  assertCatalogueOwner,
+  readProfile,
+  soundcloudHandle,
+  soundcloudTracksUrl,
+} from "./profile.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "src/data/mixes.json");
-const PROFILE = "https://soundcloud.com/jimmybrus/tracks";
+const profile = await readProfile(ROOT);
+if (!profile.soundcloud) {
+  throw new Error("This profile has no SoundCloud address. Write the JSON catalogue by hand, or add soundcloud to src/data/profile.json.");
+}
+const PROFILE = soundcloudTracksUrl(profile);
+const HANDLE = soundcloudHandle(profile);
+
+try {
+  const existing = JSON.parse(await readFile(OUT, "utf8"));
+  assertCatalogueOwner(existing, profile);
+} catch (error) {
+  if (error && typeof error === "object" && "code" in error && error.code === "ENOENT") {
+    // First scrape for this profile can create the catalogue.
+  } else {
+    throw error;
+  }
+}
 
 function undouble(n) {
   const s = String(Number(n) || 0);
@@ -46,7 +68,7 @@ await page.evaluate(async () => {
   await sleep(800);
 });
 
-const tracks = await page.evaluate(() => {
+const tracks = await page.evaluate(({ handle, artistName }) => {
   return Array.from(document.querySelectorAll(".lazyLoadingList__list > li")).map((li) => {
     const titleEl = li.querySelector("a.soundTitle__title, .soundTitle__title");
     const href =
@@ -73,11 +95,11 @@ const tracks = await page.evaluate(() => {
     const userEl = li.querySelector(".soundTitle__usernameText");
     const commentsEl = li.querySelector(".sc-ministats-comments");
     return {
-      id: href.replace(/^\/jimmybrus\//, ""),
+      id: href.replace(new RegExp(`^/${handle}/`), ""),
       title,
       permalink: href,
       url: href ? `https://soundcloud.com${href}` : "",
-      artist: userEl ? userEl.textContent.trim() : "Jimmy Brûs",
+      artist: userEl ? userEl.textContent.trim() : artistName,
       postedAt: time ? time.getAttribute("datetime") : null,
       artwork,
       genre: genreEl ? genreEl.textContent.trim() : "",
@@ -91,7 +113,7 @@ const tracks = await page.evaluate(() => {
         : 0,
     };
   }).filter((t) => t.title && t.postedAt && t.url);
-});
+}, { handle: HANDLE, artistName: profile.name });
 
 await browser.close();
 
@@ -108,9 +130,9 @@ const payload = JSON.stringify(
     scrapedAt: new Date().toISOString(),
     method: "playwright-dom",
     artist: {
-      name: "Jimmy Brûs",
-      location: "Sydney, Australia",
-      profile: "https://soundcloud.com/jimmybrus",
+      name: profile.name,
+      location: profile.location,
+      profile: profile.soundcloud,
     },
     tracks: cleaned,
   },

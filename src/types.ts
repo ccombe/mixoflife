@@ -1,5 +1,5 @@
 export type MixSource = {
-  platform: "soundcloud" | "mixcloud";
+  platform: string;
   url: string;
   key?: string;
 };

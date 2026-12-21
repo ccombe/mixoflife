@@ -8,11 +8,16 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { matchMixcloud, mixcloudSource, soundcloudSource } from "./mix-match.mjs";
+import { assertCatalogueOwner, mixcloudHandle, readProfile } from "./profile.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "src/data/mixes.json");
-const PROFILE = "https://www.mixcloud.com/jimmybrs/";
-const API = "https://api.mixcloud.com/jimmybrs/cloudcasts/?limit=100";
+const profile = await readProfile(ROOT);
+if (!profile.mixcloud) {
+  throw new Error("This profile has no Mixcloud address. Skip Mixcloud merge, or add mixcloud to src/data/profile.json.");
+}
+const PROFILE = `${String(profile.mixcloud).replace(/\/$/, "")}/`;
+const API = `https://api.mixcloud.com/${mixcloudHandle(profile)}/cloudcasts/?limit=100`;
 
 function publishArchive() {
   return new Promise((resolve, reject) => {
@@ -44,6 +49,7 @@ async function fetchCloudcasts() {
 
 export async function mergeMixcloud() {
   const archive = JSON.parse(await readFile(OUT, "utf8"));
+  assertCatalogueOwner(archive, profile);
   const cloudcasts = await fetchCloudcasts();
   const soundcloud = archive.tracks
     .filter((track) => !String(track.id).startsWith("mc-"))
@@ -76,7 +82,7 @@ export async function mergeMixcloud() {
       title: item.name,
       permalink: item.key,
       url: item.url,
-      artist: item.user?.name || archive.artist?.name || "Jimmy Brûs",
+      artist: item.user?.name || archive.artist?.name || profile.name,
       postedAt: item.created_time.replace(/Z$/, ".000Z").replace(/\+00:00$/, ".000Z"),
       artwork:
         item.pictures?.["320wx320h"] ||

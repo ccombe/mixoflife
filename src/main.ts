@@ -20,11 +20,12 @@ import {
   yearFromIso,
   type TimelineScale,
 } from "./time.ts";
+import { parseEventArchive, parseMixArchive, parseYearArchive } from "./archive.ts";
+import { playerMarkup, sourceLabel } from "./player.ts";
+import { catalogueMatchesProfile, parseProfile, type Profile } from "./profile.ts";
 import type {
-  EventArchive,
   Link,
   Mix,
-  MixArchive,
   WorldEvent,
   YearArchive,
   YearStat,
@@ -66,6 +67,7 @@ const skipsEl = document.querySelector<HTMLElement>(".skips")!;
 const statusEl = document.querySelector<HTMLElement>(".status")!;
 
 let yearsArchive: YearArchive;
+let profileName = "this catalogue";
 let mixes: Mix[] = [];
 let events: WorldEvent[] = [];
 let yearStats: YearStat[] = [];
@@ -93,10 +95,18 @@ function dataUrl(name: string) {
   return new URL(`./data/${name}`, window.location.href).href;
 }
 
-async function loadJson<T>(name: string): Promise<T> {
+async function loadJson(name: string): Promise<unknown> {
   const response = await fetch(dataUrl(name));
   if (!response.ok) throw new Error(`Could not load ${name}`);
-  return (await response.json()) as T;
+  return response.json();
+}
+
+function applyProfile(profile: Profile) {
+  document.title = `${profile.title} — ${profile.name}`;
+  const heading = document.querySelector("h1");
+  if (heading) heading.textContent = profile.title;
+  const lede = document.querySelector(".lede");
+  if (lede) lede.textContent = profile.lede;
 }
 
 function fillSelect(select: HTMLSelectElement, options: { value: string; label: string }[], current: string) {
@@ -583,19 +593,10 @@ function select(id: string | null) {
       .filter((l) => l.mixId === mix.id)
       .map((l) => ({ event: events.find((e) => e.id === l.eventId)!, days: l.days, fallback: l.fallback }));
     const sources = mix.sources;
-    const players = sources
-      .map((source) => {
-        if (source.platform === "mixcloud") {
-          const feed = encodeURIComponent(source.key || source.url.replace("https://www.mixcloud.com", ""));
-          return `<iframe class="mixcloud" title="Play ${escapeHtml(mix.title)} on Mixcloud" src="https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=${feed}"></iframe>`;
-        }
-        return `<iframe title="Play ${escapeHtml(mix.title)} on SoundCloud" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(source.url)}&color=%238fd4ea&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>`;
-      })
-      .join("");
+    const players = sources.map((source) => playerMarkup(mix.title, source)).join("");
     const linksOut = sources
       .map((source) => {
-        const label = source.platform === "mixcloud" ? "Open on Mixcloud" : "Open on SoundCloud";
-        return `<p><a href="${source.url}" target="_blank" rel="noreferrer">${label}</a></p>`;
+        return `<p><a href="${source.url}" target="_blank" rel="noreferrer">${sourceLabel(source.platform)}</a></p>`;
       })
       .join("");
     detail.innerHTML = `
@@ -603,7 +604,11 @@ function select(id: string | null) {
       ${mix.artwork ? `<img class="cover" src="${mix.artwork}" alt="" />` : ""}
       <h2>${escapeHtml(mix.title)}</h2>
       <p class="meta">${escapeHtml(mix.artist)} · ${formatWhen(yearFromIso(mix.postedAt), mix.postedAt)} · ${escapeHtml(mix.genre || "Mix")}${
-        sources.length > 1 ? " · on SoundCloud and Mixcloud" : sources[0]?.platform === "mixcloud" ? " · Mixcloud" : ""
+        sources.length > 1
+          ? ` · on ${sources.map((source) => source.platform).join(" and ")}`
+          : sources[0] && sources[0].platform !== "soundcloud"
+            ? ` · ${sources[0].platform}`
+            : ""
       }</p>
       ${players}
       ${linksOut}
@@ -649,7 +654,7 @@ function select(id: string | null) {
     detail.innerHTML = `
       <button class="close" type="button" aria-label="Close">Close</button>
       <h2>${stat.year} in the world</h2>
-      <p class="meta">Yearly totals around Jimmy’s mixes</p>
+      <p class="meta">Yearly totals around mixes by ${escapeHtml(profileName)}</p>
       <dl class="stats">
         <div><dt>Births</dt><dd>${stat.births.toLocaleString("en-AU")}</dd></div>
         <div><dt>Deaths</dt><dd>${stat.deaths.toLocaleString("en-AU")}</dd></div>
@@ -874,9 +879,17 @@ window.addEventListener("keydown", (event) => {
 async function boot() {
   fillSelect(placeSelect, PLACE_OPTIONS, placeFilter);
   fillSelect(kindSelect, KIND_OPTIONS, kindFilter);
-  const mixesArchive = await loadJson<MixArchive>("mixes.json");
-  const eventsArchive = await loadJson<EventArchive>("events.json");
-  yearsArchive = await loadJson<YearArchive>("year-stats.json");
+  const profile = parseProfile(await loadJson("profile.json"));
+  applyProfile(profile);
+  profileName = profile.name;
+  const mixesArchive = parseMixArchive(await loadJson("mixes.json"));
+  if (!catalogueMatchesProfile(mixesArchive.artist.profile, profile)) {
+    throw new Error(
+      `This page is for ${profile.name}, but the mix catalogue belongs to ${mixesArchive.artist.name}.`,
+    );
+  }
+  const eventsArchive = parseEventArchive(await loadJson("events.json"));
+  yearsArchive = parseYearArchive(await loadJson("year-stats.json"));
   mixes = mixesArchive.tracks.slice().sort((a, b) => Date.parse(a.postedAt) - Date.parse(b.postedAt));
   events = eventsArchive.events.slice().sort((a, b) => a.year - b.year);
   yearStats = yearsArchive.years;

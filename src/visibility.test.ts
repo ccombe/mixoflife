@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { drawableEvents, visibleEvents } from "./visibility.ts";
+import { drawableEvents, eventHaystack, eventMatchesQuery, visibleEvents } from "./visibility.ts";
+import { yearFromIso } from "./time.ts";
 import type { Mix, WorldEvent } from "./types.ts";
 
 const events: WorldEvent[] = [
@@ -88,6 +89,48 @@ test("search reveals a filtered-out event as a landmark and skip target", () => 
   assert.equal(visibility.landmarkYears.includes(2020.19), true);
 });
 
+test("selection reveals a filtered-out event", () => {
+  const visibility = visibleEvents({
+    events,
+    mixes,
+    place: "australia",
+    kind: "plague",
+    query: "",
+    selectedId: "covid",
+  });
+  assert.equal(visibility.revealed.some((event) => event.id === "covid"), true);
+  assert.deepEqual(visibility.matching.map((event) => event.id), ["au-covid"]);
+});
+
+test("event search ignores an empty query and matches haystack text", () => {
+  assert.equal(eventMatchesQuery(events[2], ""), false);
+  assert.equal(eventMatchesQuery(events[2], "pandemic"), true);
+  assert.equal(eventMatchesQuery(events[2], "plague"), true);
+  assert.equal(eventMatchesQuery(events[1], "imagined future"), false);
+  assert.equal(eventMatchesQuery({ ...events[2], speculative: true }, "imagined future"), true);
+  assert.match(eventHaystack({ ...events[2], speculative: true }), /imagined future/);
+  assert.equal(eventHaystack(events[2]).includes("who declares"), true);
+  assert.equal(eventMatchesQuery(events[2], "pandemic a global"), true);
+  assert.equal(eventMatchesQuery({ ...events[2], group: undefined }, "fallow"), false);
+  assert.equal(eventMatchesQuery(events[2], "fallow"), false);
+});
+
+test("mix years stay landmarks and skip marks stay in year order", () => {
+  const visibility = visibleEvents({
+    events,
+    mixes,
+    place: "all",
+    kind: "all",
+    query: "",
+    selectedId: null,
+  });
+  assert.equal(visibility.landmarkYears.includes(yearFromIso(mixes[0].postedAt)), true);
+  assert.deepEqual(
+    visibility.skipMarks.map((mark) => mark.id),
+    ["eclipse", "covid", "mix-1", "au-covid"],
+  );
+});
+
 test("zoomed-out drawable events keep only heavy marks unless selected", () => {
   const visibility = visibleEvents({
     events,
@@ -99,4 +142,13 @@ test("zoomed-out drawable events keep only heavy marks unless selected", () => {
   });
   const drawable = drawableEvents(visibility.revealed, 500, null, "");
   assert.deepEqual(drawable.map((event) => event.id).sort(), ["au-covid", "eclipse"]);
+  assert.equal(drawableEvents(visibility.revealed, 399, null, "").some((event) => event.id === "covid"), true);
+  assert.equal(drawableEvents(visibility.revealed, 400, null, "").some((event) => event.id === "covid"), true);
+  assert.equal(drawableEvents(visibility.revealed, 401, null, "").some((event) => event.id === "covid"), false);
+  assert.equal(drawableEvents(visibility.revealed, 500, "covid", "").some((event) => event.id === "covid"), true);
+  assert.equal(drawableEvents(visibility.revealed, 500, null, "pandemic").some((event) => event.id === "covid"), true);
+  const heavy = { ...events[2], id: "heavy", weight: 3 };
+  const heavier = { ...events[2], id: "heavier", weight: 4 };
+  assert.equal(drawableEvents([heavy], 500, null, "").map((event) => event.id)[0], "heavy");
+  assert.equal(drawableEvents([heavier], 500, null, "").map((event) => event.id)[0], "heavier");
 });

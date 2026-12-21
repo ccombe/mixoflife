@@ -505,7 +505,7 @@ def main() -> None:
     }
     text = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
     (PUBLIC / "events.json").write_text(text)
-    for name in ("mixes.json", "year-stats.json"):
+    for name in ("mixes.json", "year-stats.json", "profile.json"):
         (PUBLIC / name).write_text((SRC / name).read_text())
     added = ", ".join(row["id"] for row in extra) if extra else "none"
     print(f"Wrote {len(events)} events ({len(extra)} newly added: {added}) to {PUBLIC / 'events.json'}")
