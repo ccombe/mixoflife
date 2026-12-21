@@ -1,6 +1,6 @@
 # Mix of Life
 
-Interactive timeline of [Jimmy Brûs](https://soundcloud.com/jimmybrus) mixes on SoundCloud and [Mixcloud](https://www.mixcloud.com/jimmybrs/), linked to world events around each release date.
+Interactive timeline of [Jimmy Brûs](https://soundcloud.com/jimmybrus) mixes on SoundCloud and [Mixcloud](https://www.mixcloud.com/jimmybrs/), linked to world events around each release date. The current person, page copy, and source addresses live in `src/data/profile.json`. Their mixes stay in `src/data/mixes.json`. Another person's catalogue can live in `catalogues/<id>/`. Agents rebuilding a catalogue should follow `AGENTS.md`.
 
 ## Open it
 
@@ -24,8 +24,9 @@ npm run build
 
 ```bash
 npm install
-npm run scrape     # optional SoundCloud refresh; uses a local Chromium window, not the SoundCloud API
-npm run mixcloud   # merge Mixcloud cloudcasts; same mix on both sites keeps two links
+npm run scrape     # optional SoundCloud refresh for the current profile; uses a local Chromium window, not the SoundCloud API
+npm run mixcloud   # merge Mixcloud cloudcasts for the current profile; same mix on both sites keeps two links
+npm run validate   # check the live profile and catalogue
 npm run dev
 ```
 

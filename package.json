@@ -11,6 +11,7 @@
     "scrape": "node scripts/scrape.mjs",
     "mixcloud": "node scripts/merge-mixcloud.mjs",
     "archive": "python3 scripts/build-archive.py",
+    "validate": "node --experimental-strip-types scripts/validate-catalogue.ts && node --experimental-strip-types scripts/validate-catalogue.ts --published",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test src/*.test.ts scripts/*.test.mjs"
   },

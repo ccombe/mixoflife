@@ -1,4 +1,5 @@
 node_modules
+.fallow/
 /assets/
 __pycache__/
 *.py[cod]

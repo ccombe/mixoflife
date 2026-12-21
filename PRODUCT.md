@@ -2,7 +2,7 @@
 
 ## Product
 
-A local, interactive listening map of Jimmy Brûs mixes from SoundCloud, placed on a timeline and linked to world events that happened around each release.
+A local, interactive listening map of one person's published mixes, placed on a timeline and linked to world events that happened around each release. The current catalogue is Jimmy Brûs on SoundCloud and Mixcloud.
 
 ## Users
 
